@@ -89,7 +89,7 @@ Every version is one commit. [CONTRIBUTING.md](CONTRIBUTING.md) says how to repo
 ## The old Ori
 
 Until version 0.1.0 came out, Ori was a programming language of its own, which shares nothing with this compiler but the
-name. [The old Ori](https://ori-lang.com/old-ori/) says what became of it. Its code is on the branch `master`.
+name. [The old Ori](https://ori-lang.com/old-ori/) says what became of it. Its code is on the branch `old_ori`.
 
 ## Licence
 
