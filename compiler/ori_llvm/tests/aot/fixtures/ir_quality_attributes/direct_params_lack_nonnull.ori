@@ -1,3 +1,0 @@
-@add (a: int, b: int) -> int = a + b;
-
-@main () -> int = add(a: 1, b: 2);

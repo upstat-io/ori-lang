@@ -1,5 +1,0 @@
-@main () -> int = {
-    let a = !(!true);
-    let b = !(!false);
-    if a == true && b == false then 0 else 1
-}

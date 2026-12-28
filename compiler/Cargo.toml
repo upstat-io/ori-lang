@@ -1,0 +1,47 @@
+[workspace]
+resolver = "2"
+# One crate of the front end is ours. Clippy only looks at the members of a workspace.
+members = ["ori_*", "proofs", "frontend/rustc_fn_attrs"]
+# The rest of it is a workspace of its own, so for this one its crates are like any others from elsewhere: built once, and
+# as the profiles below say for those.
+exclude = ["frontend"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+license = "MIT OR Apache-2.0"
+
+[workspace.lints.rust]
+unsafe_code = "warn"
+
+[workspace.lints.clippy]
+allow_attributes_without_reason = "warn"
+iter_over_hash_type = "warn"
+let_underscore_must_use = "warn"
+undocumented_unsafe_blocks = "warn"
+unused_result_ok = "warn"
+unwrap_used = "warn"
+
+# A panic names its file and line without any debug information. Whoever needs more, for a debugger or a profiler, adds
+# --config 'profile.dev.debug="line-tables-only"', or the same for `release`.
+[profile.dev]
+opt-level = 1
+debug = false
+
+# Everything that is not ours is large and rarely changes, so it is always built optimized. Most of it is the front end.
+[profile.dev.package."*"]
+opt-level = 2
+
+# This one is ours, but works in the middle of the front end.
+[profile.dev.package.rustc_fn_attrs]
+opt-level = 2
+
+[profile.release.package.rustc_thread_pool]
+# rustc's fork of Rayon has deadlock detection that overflows now and then (rust-lang/rust issue 90227).
+overflow-checks = false
+
+# The ori that people run. `ori_dist` builds it and adds what Cargo has no setting for.
+[profile.dist]
+inherits = "release"
+lto = "thin"
+codegen-units = 1

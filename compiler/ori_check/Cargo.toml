@@ -1,0 +1,15 @@
+[package]
+name = "ori_check"
+description = "Finds what is wrong with a program by reading its graph"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+ori_graph = { path = "../ori_graph" }
+
+[dev-dependencies]
+ori_samples = { path = "../ori_samples" }

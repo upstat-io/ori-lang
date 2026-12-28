@@ -1,3 +1,0 @@
-@main () -> int = {
-    if `{'A':>5}` == "    A" then 0 else 1
-}

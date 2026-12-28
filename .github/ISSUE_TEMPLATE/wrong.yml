@@ -1,0 +1,36 @@
+name: Something is wrong
+description: Ori compiles a program wrongly, takes or refuses one that it should not, or crashes
+body:
+  - type: textarea
+    id: program
+    attributes:
+      label: The program
+      description: The shorter, the better. No issue is needed for one that Ori refuses with "ori does not support ... yet".
+      render: rust
+    validations:
+      required: true
+  - type: input
+    id: command
+    attributes:
+      label: How it is compiled
+      placeholder: ori -Z unstable-options -C panic=immediate-abort program.rs
+    validations:
+      required: true
+  - type: textarea
+    id: happens
+    attributes:
+      label: What happens
+      description: What Ori says, or what the program does when it runs
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What happens with rustc
+  - type: input
+    id: version
+    attributes:
+      label: What `ori -V` says
+      placeholder: ori 0.1.0 (front end of rustc 1.99.1 (58cf8f9c3 2026-10-13))
+    validations:
+      required: true

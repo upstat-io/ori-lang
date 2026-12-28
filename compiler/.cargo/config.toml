@@ -1,0 +1,14 @@
+# What rustc's build system would set for its own front end. The version string must equal the pinned rustc's,
+# because crate metadata is only accepted when both match.
+[env]
+RUSTC_BOOTSTRAP = "1"
+CFG_VERSION = "1.99.1 (58cf8f9c3 2026-10-13)"
+CFG_RELEASE = "1.99.1"
+CFG_RELEASE_CHANNEL = "stable"
+CFG_VER_HASH = "58cf8f9c35b355199727627d07ae34a4e2846d67"
+CFG_VER_DATE = "2026-10-13"
+CFG_VIRTUAL_RUST_SOURCE_BASE_DIR = "/rustc/58cf8f9c35b355199727627d07ae34a4e2846d67"
+CFG_VIRTUAL_RUSTC_DEV_SOURCE_BASE_DIR = "/rustc-dev/58cf8f9c35b355199727627d07ae34a4e2846d67"
+CFG_COMPILER_HOST_TRIPLE = "x86_64-unknown-linux-gnu"
+CFG_DISABLE_UNSTABLE_FEATURES = "1"
+RUSTC_INSTALL_BINDIR = "bin"

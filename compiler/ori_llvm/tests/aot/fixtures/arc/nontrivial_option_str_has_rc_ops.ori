@@ -1,7 +1,0 @@
-@main () -> int = {
-    let $x = Some("hello");
-    match x {
-        Some(v) -> len(collection: v),
-        None -> 0
-    }
-}

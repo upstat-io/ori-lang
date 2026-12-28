@@ -1,0 +1,10 @@
+# rustc's own crates are kept close to upstream, so their warnings are not ours to act on. How they are built is up to the
+# workspace that uses them.
+[workspace]
+resolver = "2"
+members = ["rustc_*"]
+# This one is ours, and belongs to the workspace that uses all of them.
+exclude = ["rustc_fn_attrs"]
+
+[workspace.lints.rust]
+warnings = "allow"

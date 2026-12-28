@@ -1,4 +1,0 @@
-@main () -> int = {
-    let result = ["1234567890123456789012345", "abcdefghijklmnopqrstuvwxy"].iter().join(separator: ", ");
-    if result == "1234567890123456789012345, abcdefghijklmnopqrstuvwxy" then 0 else 1
-}

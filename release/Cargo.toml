@@ -1,0 +1,24 @@
+[package]
+name = "ori_release"
+description = "Makes the files of a release of Ori"
+version = "0.1.0"
+edition = "2024"
+license = "MIT OR Apache-2.0"
+publish = false
+
+[workspace]
+
+[lints.rust]
+unsafe_code = "forbid"
+
+[lints.clippy]
+allow_attributes_without_reason = "warn"
+iter_over_hash_type = "warn"
+undocumented_unsafe_blocks = "warn"
+unused_result_ok = "warn"
+unwrap_used = "warn"
+
+[dependencies]
+anyhow = "1.0.105"
+serde = { version = "1.0.230", features = ["derive"] }
+serde_json = "1.0.157"

@@ -1,3 +1,0 @@
-@double (x: int) -> int = x * 2;
-
-@main () -> int = double(x: 21);

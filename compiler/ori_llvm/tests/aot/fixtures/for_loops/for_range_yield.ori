@@ -1,4 +1,0 @@
-@main () -> int = {
-    let result = for i in 0..4 yield i * i;
-    if result.length() == 4 then 0 else 1
-}

@@ -1,4 +1,0 @@
-// #A 2D point.
-// * y: The Y coordinate.
-// * x: The X coordinate.
-type Point = { x: int, y: int }

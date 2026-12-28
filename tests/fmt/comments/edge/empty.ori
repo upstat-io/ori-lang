@@ -1,3 +1,0 @@
-//
-// A function with an empty comment above.
-@identity (x: int) -> int = x;

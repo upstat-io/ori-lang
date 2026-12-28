@@ -1,4 +1,0 @@
-@main () -> int = {
-    let r: Result<int, str> = Err("fail");
-    if r.is_err() then 0 else 1
-}

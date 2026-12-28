@@ -1,0 +1,19 @@
+#!/bin/bash
+# Stands in for a connection to another machine: `ssh <host> -- <command>` runs the command in a folder of the test.
+# As long as there is a file with that name and `.broken`, nobody can be reached.
+[ -e "$ELSEWHERE.broken" ] && exit 255
+echo "$1" >> "$ELSEWHERE.hosts"
+cd "$ELSEWHERE" || exit 1
+# A second user tries the lock before the upload and again before the receipt.
+exec /bin/sh -c "$3" > >(
+    for stage in earlier measured; do
+        IFS= read -r -d '' records || exit 1
+        # Without measurements the folder may already be gone.
+        if [[ $stage == earlier || -n $records ]] && flock --nonblock there true; then
+            echo "the folder was free at $stage" >&2
+            exit 1
+        fi
+        [ -e "$ELSEWHERE.broken" ] && exit 255
+        printf '%s\0' "$records"
+    done
+)

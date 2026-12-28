@@ -1,5 +1,0 @@
-@main () -> int = {
-    let x = 10;
-    let y = 3;
-    x * y + 3
-}

@@ -1,0 +1,75 @@
+# How many times better the figure of Ori is than the one of rustc, and which one of some is the middle. Whoever works that out
+# is tested with these cases, here and wherever else the results are shown, so that all of them say the same.
+
+[[factors]]
+better = "lower"
+rustc = 10.0
+ori = 4.0
+factor = 2.5
+
+[[factors]]
+better = "higher"
+rustc = 10.0
+ori = 4.0
+factor = 0.4
+
+[[factors]]
+better = "lower"
+rustc = 3.0
+ori = 3.0
+factor = 1.0
+
+# Nobody can say how many times better nothing is, nor how many times better something is than nothing.
+[[factors]]
+better = "lower"
+rustc = 10.0
+ori = 0.0
+
+[[factors]]
+better = "lower"
+rustc = 0.0
+ori = 10.0
+
+[[factors]]
+better = "higher"
+rustc = 0.0
+ori = 10.0
+
+[[factors]]
+better = "higher"
+rustc = 0.0
+ori = 0.0
+
+[[middles]]
+of = [7.0]
+middle = 7.0
+
+[[middles]]
+of = [9.0, 1.0, 2.0]
+middle = 2.0
+
+# Of an even count, it lies halfway between the two in the middle.
+[[middles]]
+of = [8.0, 1.0, 100.0, 3.0]
+middle = 5.5
+
+# Whether a program counts in a figure for all of them. `from` is the least that it has to come to with every build of Ori.
+[[counting]]
+ori = [0.0, 0.5]
+counts = true
+
+[[counting]]
+from = 1.0
+ori = [1.0, 7.0]
+counts = true
+
+[[counting]]
+from = 1.0
+ori = [7.0, 0.999]
+counts = false
+
+# Where nothing was measured, nothing speaks against it.
+[[counting]]
+from = 1.0
+ori = []
+counts = true

@@ -1,0 +1,15 @@
+[package]
+name = "ori_dist"
+description = "Builds the ori that people run, as well as the official rustc is built"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+anyhow = "1.0.105"
+
+[dev-dependencies]
+serde_json = "1.0.145"

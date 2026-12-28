@@ -1,7 +1,0 @@
-// Simple let bindings
-// Spec: 06-expressions.md § Let Bindings
-
-@with_binding () -> int = {
-    let x = 42;
-    x
-}

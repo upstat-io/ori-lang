@@ -1,4 +1,0 @@
-@main () -> int = {
-    let s = 0.to_str();
-    if s == "0" then 0 else 1
-}

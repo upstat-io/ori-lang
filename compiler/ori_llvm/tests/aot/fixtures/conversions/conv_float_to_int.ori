@@ -1,5 +1,0 @@
-@main () -> int = {
-    let f = 42.0;
-    let x = f.to_int();
-    if x == 42 then 0 else 1
-}

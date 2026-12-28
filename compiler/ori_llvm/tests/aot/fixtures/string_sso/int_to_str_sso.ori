@@ -1,4 +1,0 @@
-@main () -> int = {
-    let s = 42.to_str();
-    if s == "42" && s.length() == 2 then 0 else 1
-}

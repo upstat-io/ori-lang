@@ -1,5 +1,0 @@
-@main () -> int = {
-    let n = 0;
-    let f: float = n.into();
-    if f == 0.0 then 0 else 1
-}

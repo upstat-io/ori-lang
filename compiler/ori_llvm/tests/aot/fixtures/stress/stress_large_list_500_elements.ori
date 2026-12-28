@@ -1,5 +1,0 @@
-@main () -> int = {
-    let xs = for i in 0..500 yield i;
-    let count = xs.iter().count();
-    if count == 500 then 0 else 1
-}

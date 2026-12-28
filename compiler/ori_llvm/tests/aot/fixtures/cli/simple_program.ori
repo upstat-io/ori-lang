@@ -1,5 +1,0 @@
-@main () -> void = {
-    let x = 42;
-    let y = x + 1;
-    print(msg: "Hello from Ori!")
-}

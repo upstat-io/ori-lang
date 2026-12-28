@@ -1,6 +1,0 @@
-@main () -> int = {
-    let a = "hello ";
-    let b = "world";
-    let c = a + b;
-    if c == "hello world" then 0 else 1
-}

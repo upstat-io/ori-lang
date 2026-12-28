@@ -1,0 +1,2 @@
+# This code keeps the form it has in rustc, so that a newer version can be taken over without needless differences.
+disable_all_formatting = true

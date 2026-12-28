@@ -1,0 +1,5 @@
+# The front end in compiler/frontend is the source of this release of Rust, so everything here is built with that one.
+[toolchain]
+channel = "1.99.1"
+# LLVM's tools add up what an ori counts while compiler/ori_dist builds the one for a release.
+components = ["llvm-tools"]

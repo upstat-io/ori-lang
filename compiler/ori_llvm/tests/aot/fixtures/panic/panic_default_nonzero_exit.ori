@@ -1,3 +1,0 @@
-@main () -> int = {
-    panic(msg: "deliberate test panic")
-}

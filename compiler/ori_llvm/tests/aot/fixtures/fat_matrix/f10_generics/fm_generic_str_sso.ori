@@ -1,6 +1,0 @@
-@identity<T> (x: T) -> T = x;
-
-@main () -> int = {
-    let s = identity(x: "hello");
-    if s.length() == 5 then 0 else 1
-}

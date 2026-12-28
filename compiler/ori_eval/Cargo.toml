@@ -1,25 +1,12 @@
 [package]
 name = "ori_eval"
-description = "Interpreter/evaluator for the Ori compiler"
+description = "Runs a graph directly and says what each operation computes"
 version.workspace = true
 edition.workspace = true
 license.workspace = true
-repository.workspace = true
-
-[dependencies]
-ori_ir.workspace = true
-ori_registry.workspace = true
-ori_patterns.workspace = true
-parking_lot.workspace = true
-ori_stack.workspace = true
-rustc-hash.workspace = true
-smallvec.workspace = true
-tracing.workspace = true
-
-[dev-dependencies]
-pretty_assertions.workspace = true
-ori_lexer.workspace = true
-ori_parse.workspace = true
 
 [lints]
 workspace = true
+
+[dependencies]
+ori_graph = { path = "../ori_graph" }

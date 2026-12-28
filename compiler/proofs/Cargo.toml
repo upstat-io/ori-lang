@@ -1,0 +1,21 @@
+[package]
+name = "ori_proofs"
+description = "Holds the compiler against what is proven about it in Lean"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false
+
+[lints]
+workspace = true
+
+# It consists of tests alone. The proofs themselves are written in Lean and lie beside it.
+[[test]]
+name = "lean"
+
+[dev-dependencies]
+fastrand = "2.3.0"
+ori_eval = { path = "../ori_eval" }
+ori_graph = { path = "../ori_graph" }
+ori_passes = { path = "../ori_passes" }
+ori_samples = { path = "../ori_samples" }

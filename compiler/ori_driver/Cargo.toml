@@ -1,0 +1,53 @@
+[package]
+name = "ori_driver"
+description = "The ori command: Rust source in, machine code out"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "ori"
+path = "src/main.rs"
+
+[lints]
+workspace = true
+
+[dependencies]
+anstyle = "1.0.13"
+ctrlc = { version = "3.5.4", features = ["termination"] }
+libc = "0.2"
+ori_check = { path = "../ori_check" }
+ori_graph = { path = "../ori_graph" }
+ori_link = { path = "../ori_link" }
+ori_lower = { path = "../ori_lower" }
+ori_passes = { path = "../ori_passes" }
+ori_x64 = { path = "../ori_x64" }
+rustc_attr_ir = { path = "../frontend/rustc_attr_ir" }
+rustc_attr_parsing = { path = "../frontend/rustc_attr_parsing" }
+rustc_crate_store = { path = "../frontend/rustc_crate_store" }
+rustc_data_structures = { path = "../frontend/rustc_data_structures" }
+rustc_errors = { path = "../frontend/rustc_errors" }
+rustc_feature = { path = "../frontend/rustc_feature" }
+rustc_hir = { path = "../frontend/rustc_hir" }
+rustc_infer = { path = "../frontend/rustc_infer" }
+rustc_interface = { path = "../frontend/rustc_interface" }
+rustc_lexer = { path = "../frontend/rustc_lexer" }
+rustc_lint = { path = "../frontend/rustc_lint" }
+rustc_middle = { path = "../frontend/rustc_middle" }
+rustc_passes = { path = "../frontend/rustc_passes" }
+rustc_session = { path = "../frontend/rustc_session" }
+rustc_span = { path = "../frontend/rustc_span" }
+rustc_target = { path = "../frontend/rustc_target" }
+rustc_trait_selection = { path = "../frontend/rustc_trait_selection" }
+shlex = "1.0"
+tempfile = "3.7.1"
+# rustc's own build uses it too. Its only default feature is for threads in the background, which nothing here needs.
+tikv-jemallocator = { version = "0.8.0", default-features = false }
+# Nothing here logs. The feature leaves out of the whole front end, in every build, what would only show in a log.
+tracing = { version = "0.1", features = ["max_level_off"] }
+
+[dev-dependencies]
+nix = { version = "0.32", features = ["signal", "term"] }
+object = { version = "0.39", default-features = false, features = ["std", "elf", "read_core"] }
+ori_samples = { path = "../ori_samples" }
+perf-event2 = "0.7.4"

@@ -1,327 +1,116 @@
 name: Release
 
+# Whoever brings out a version starts this on its tag.
 on:
-  push:
-    tags:
-      - 'v*'
+  workflow_dispatch:
 
-# Cancel previous runs on the same tag (e.g., if tag is force-pushed)
+permissions: {}
+
+# One after the other. Whatever has begun to come out is not stopped halfway.
 concurrency:
-  group: ${{ github.workflow }}-${{ github.ref }}
-  cancel-in-progress: true
-
-env:
-  CARGO_TERM_COLOR: always
-  LLVM_VERSION: "21"
-  RUST_VERSION: "1.93.1"
+  group: release
 
 jobs:
-  validate:
-    name: Validate Release
-    runs-on: ubuntu-latest
-    timeout-minutes: 5
+  build:
+    name: Build the files
+    runs-on: ubuntu-24.04
+    # A program runs on the system that it was built on and on newer ones. This is an old one.
+    container: ubuntu:22.04@sha256:9040fa528ca1bf83869d9572c53fa2047335e980ac5606774b369d3363d97591
+    timeout-minutes: 180
+    permissions:
+      contents: read
+      # These two are for the proof of where the files were built.
+      id-token: write
+      attestations: write
     steps:
-      - uses: actions/checkout@v4
-        with:
-          fetch-depth: 0
-
-      - name: Verify tag is on master branch
+      - name: Get what the build needs
         run: |
-          # Check if the tagged commit is reachable from master
-          if ! git merge-base --is-ancestor ${{ github.sha }} origin/master; then
-            echo "ERROR: Release tags must be on the master branch."
-            echo ""
-            echo "The tagged commit (${{ github.sha }}) is not on master."
-            echo "Please ensure you're tagging a commit that has been merged to master."
-            exit 1
-          fi
-          echo "Tag is on master branch - OK"
+          apt-get update
+          apt-get install --yes --no-install-recommends ca-certificates curl gcc git libc6-dev make
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Get Rust
+        run: |
+          curl --proto =https --tlsv1.2 -fsSLO https://static.rust-lang.org/rustup/archive/1.29.4/x86_64-unknown-linux-gnu/rustup-init
+          echo "dd881cd289f588cae10e098b675fe77e2dc66cba7246a2ef2381f33a0f363c13  rustup-init" | sha256sum --check
+          chmod +x rustup-init
+          ./rustup-init -y --profile minimal --default-toolchain none
+          rm rustup-init
+          echo "$HOME/.cargo/bin" >> "$GITHUB_PATH"
+          "$HOME/.cargo/bin/rustup" toolchain install
+      - name: Build Ori
+        run: cargo run --locked --package ori_dist -- ../ori
+        working-directory: compiler
+      - name: Make the files
+        run: cargo run --locked -- "$TAG" ../ori ../made
+        working-directory: release
+        env:
+          TAG: ${{ github.ref_name }}
+      - name: Prove where they were built
+        uses: actions/attest@1e69f48acb82d1966a394da916b4c1698aa569d6 # v4.2.2
+        with:
+          subject-checksums: made/files/SHA256SUMS
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: release
+          path: made
+          if-no-files-found: error
 
-      - name: Check version synchronization
-        run: ./scripts/sync-version.sh --check
-
-  # Linux builds use Docker container with LLVM pre-installed
-  build-linux:
-    name: Build Linux (${{ matrix.arch }})
-    needs: validate
-    runs-on: ubuntu-latest
-    timeout-minutes: 30
+  try:
+    name: Try the files on ${{ matrix.system }}
+    needs: build
     strategy:
-      fail-fast: false
       matrix:
-        include:
-          - arch: x86_64
-            target: x86_64-unknown-linux-gnu
-            name: linux-x86_64
-          # TODO: Enable aarch64 once cross-compilation with LLVM is sorted
-          # - arch: aarch64
-          #   target: aarch64-unknown-linux-gnu
-          #   name: linux-aarch64
-
-    steps:
-      - uses: actions/checkout@v4
-        with:
-          fetch-depth: 0
-
-      - name: Derive build number from tag
-        run: |
-          # Extract full version from tag: v2026.02.27.2-alpha → 2026.02.27.2-alpha
-          BUILD="${GITHUB_REF_NAME#v}"
-          if [[ -n "$BUILD" ]]; then
-            echo "$BUILD" > BUILD_NUMBER
-          else
-            ./scripts/bump-build.sh  # Fallback
-          fi
-          echo "Build number: $(cat BUILD_NUMBER)"
-
-      - name: Sync Cargo versions from BUILD_NUMBER
-        run: ./scripts/sync-version.sh
-
-      - name: Set up Docker Buildx
-        uses: docker/setup-buildx-action@v3
-
-      - name: Build LLVM Docker image
-        uses: docker/build-push-action@v6
-        with:
-          context: docker/llvm
-          load: true
-          tags: ori-llvm:latest
-          cache-from: type=gha
-          cache-to: type=gha,mode=max
-
-      - name: Build with LLVM
-        run: |
-          docker run --rm -v ${{ github.workspace }}:/workspace ori-llvm:latest \
-            sh -c "cargo build --release -p oric -p ori_rt && strip /workspace/target/release/ori"
-
-      - name: Package
-        run: |
-          mkdir -p staging/lib
-          cp target/release/ori staging/
-          cp target/release/libori_rt.a staging/lib/
-          cp -r library staging/library
-          cd staging
-          tar -czvf ../ori-${{ github.ref_name }}-${{ matrix.name }}.tar.gz ori lib/ library/
-          cd ..
-
-      - name: Upload artifact
-        uses: actions/upload-artifact@v4
-        with:
-          name: ori-${{ matrix.name }}
-          path: ori-${{ github.ref_name }}-${{ matrix.name }}.tar.gz
-
-  # macOS builds install LLVM via Homebrew
-  build-macos:
-    name: Build macOS (${{ matrix.arch }})
-    needs: validate
-    runs-on: ${{ matrix.runner }}
+        system: [ubuntu-22.04, ubuntu-latest]
+    runs-on: ${{ matrix.system }}
     timeout-minutes: 30
-    strategy:
-      fail-fast: false
-      matrix:
-        include:
-          - arch: x86_64
-            runner: macos-15-intel
-            target: x86_64-apple-darwin
-            name: darwin-x86_64
-          - arch: aarch64
-            runner: macos-14
-            target: aarch64-apple-darwin
-            name: darwin-aarch64
-
+    permissions:
+      contents: read
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
-          fetch-depth: 0
-
-      - name: Derive build number from tag
-        run: |
-          # Extract full version from tag: v2026.02.27.2-alpha → 2026.02.27.2-alpha
-          BUILD="${GITHUB_REF_NAME#v}"
-          if [[ -n "$BUILD" ]]; then
-            echo "$BUILD" > BUILD_NUMBER
-          else
-            ./scripts/bump-build.sh  # Fallback
-          fi
-          echo "Build number: $(cat BUILD_NUMBER)"
-
-      - name: Sync Cargo versions from BUILD_NUMBER
-        run: ./scripts/sync-version.sh
-
-      - name: Install LLVM
-        run: |
-          brew install llvm@${{ env.LLVM_VERSION }}
-          echo "LLVM_SYS_211_PREFIX=$(brew --prefix llvm@${{ env.LLVM_VERSION }})" >> $GITHUB_ENV
-
-      - name: Install Rust
-        uses: dtolnay/rust-toolchain@stable
+          persist-credentials: false
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
         with:
-          toolchain: ${{ env.RUST_VERSION }}
-          targets: ${{ matrix.target }}
-
-      - name: Build with LLVM
-        run: cargo build --release -p oric -p ori_rt --target ${{ matrix.target }}
-
-      - name: Package
+          name: release
+          path: made
+      - name: Unpack them
         run: |
-          mkdir -p staging/lib
-          cp target/${{ matrix.target }}/release/ori staging/
-          strip staging/ori
-          cp target/${{ matrix.target }}/release/libori_rt.a staging/lib/
-          cp -r library staging/library
-          cd staging
-          tar -czvf ../ori-${{ github.ref_name }}-${{ matrix.name }}.tar.gz ori lib/ library/
-          cd ..
+          sha256sum --check SHA256SUMS
+          tar -xzf ori-*.tar.gz --strip-components=1
+        working-directory: made/files
+      - name: Get Rust
+        run: rustup toolchain install
+      - name: Compile and run the examples
+        run: cargo test --locked
+        working-directory: examples
+        env:
+          ORI: ${{ github.workspace }}/made/files/bin/ori
 
-      - name: Upload artifact
-        uses: actions/upload-artifact@v4
-        with:
-          name: ori-${{ matrix.name }}
-          path: ori-${{ github.ref_name }}-${{ matrix.name }}.tar.gz
-
-  # Windows builds use our custom LLVM package with all targets
-  # See: https://github.com/upstat-io/llvm-package-windows
-  build-windows:
-    name: Build Windows (x86_64)
-    needs: validate
-    runs-on: windows-2022
-    timeout-minutes: 60
-
-    env:
-      LLVM_SYS_211_PREFIX: C:\LLVM
-
-    steps:
-      - uses: actions/checkout@v4
-        with:
-          fetch-depth: 0
-
-      - name: Derive build number from tag
-        shell: bash
-        run: |
-          # Extract full version from tag: v2026.02.27.2-alpha → 2026.02.27.2-alpha
-          BUILD="${GITHUB_REF_NAME#v}"
-          if [[ -n "$BUILD" ]]; then
-            echo "$BUILD" > BUILD_NUMBER
-          else
-            ./scripts/bump-build.sh  # Fallback
-          fi
-          echo "Build number: $(cat BUILD_NUMBER)"
-
-      - name: Sync Cargo versions from BUILD_NUMBER
-        shell: bash
-        run: ./scripts/sync-version.sh
-
-      - name: Download LLVM
-        run: |
-          # Download our pre-built LLVM with all targets
-          $LLVM_URL = "https://github.com/upstat-io/llvm-package-windows/releases/download/v21.1.8/LLVM-21.1.8-win64.7z"
-          Write-Host "Downloading LLVM from $LLVM_URL"
-          curl.exe -fLO $LLVM_URL
-          Write-Host "Extracting LLVM to C:\LLVM..."
-          7z x LLVM-21.1.8-win64.7z -oC:\LLVM
-
-      - name: Verify LLVM
-        run: |
-          Write-Host "LLVM_SYS_211_PREFIX = $env:LLVM_SYS_211_PREFIX"
-          & "$env:LLVM_SYS_211_PREFIX\bin\llvm-config.exe" --version
-          & "$env:LLVM_SYS_211_PREFIX\bin\llvm-config.exe" --targets-built
-
-      - name: Install Rust
-        uses: dtolnay/rust-toolchain@stable
-        with:
-          toolchain: ${{ env.RUST_VERSION }}
-          targets: x86_64-pc-windows-msvc
-
-      - name: Build with LLVM
-        run: cargo build --release -p oric -p ori_rt --target x86_64-pc-windows-msvc
-
-      - name: Package
-        run: |
-          mkdir staging
-          mkdir staging/lib
-          Copy-Item target/x86_64-pc-windows-msvc/release/ori.exe staging/
-          Copy-Item target/x86_64-pc-windows-msvc/release/ori_rt.lib staging/lib/
-          Copy-Item -Recurse library staging/library
-          cd staging
-          7z a ../ori-${{ github.ref_name }}-windows-x86_64.zip ori.exe lib/ library/
-          cd ..
-
-      - name: Upload artifact
-        uses: actions/upload-artifact@v4
-        with:
-          name: ori-windows-x86_64
-          path: ori-${{ github.ref_name }}-windows-x86_64.zip
-
-  release:
-    name: Create Release
-    needs: [build-linux, build-macos, build-windows]
-    runs-on: ubuntu-latest
+  publish:
+    name: Publish the release
+    needs: try
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
     permissions:
       contents: write
-
     steps:
-      - name: Checkout
-        uses: actions/checkout@v4
-
-      - name: Download Linux artifact
-        uses: actions/download-artifact@v4
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
         with:
-          name: ori-linux-x86_64
-          path: artifacts
-
-      - name: Download macOS x86_64 artifact
-        uses: actions/download-artifact@v4
-        with:
-          name: ori-darwin-x86_64
-          path: artifacts
-
-      - name: Download macOS aarch64 artifact
-        uses: actions/download-artifact@v4
-        with:
-          name: ori-darwin-aarch64
-          path: artifacts
-
-      - name: Download Windows artifact
-        uses: actions/download-artifact@v4
-        with:
-          name: ori-windows-x86_64
-          path: artifacts
-
-      - name: Generate checksums
+          name: release
+          path: made
+      # This can be run again after a failure. What is out already stays as it is, and what is left of an attempt that was cut
+      # off is no release yet.
+      - name: Publish it
         run: |
-          cd artifacts
-          sha256sum ori-* > checksums-sha256.txt
-          cat checksums-sha256.txt
-
-      - name: Determine release type
-        id: release_type
-        run: |
-          VERSION="${GITHUB_REF_NAME#v}"
-          if [[ "$VERSION" == *"alpha"* ]]; then
-            echo "prerelease=true" >> $GITHUB_OUTPUT
-            echo "name=Ori $VERSION (Nightly)" >> $GITHUB_OUTPUT
-            echo "This is an alpha/nightly release"
-          elif [[ "$VERSION" == *"beta"* ]]; then
-            echo "prerelease=true" >> $GITHUB_OUTPUT
-            echo "name=Ori $VERSION (Beta)" >> $GITHUB_OUTPUT
-            echo "This is a beta release"
-          elif [[ "$VERSION" == *"rc"* ]]; then
-            echo "prerelease=true" >> $GITHUB_OUTPUT
-            echo "name=Ori $VERSION (Release Candidate)" >> $GITHUB_OUTPUT
-            echo "This is a release candidate"
-          else
-            echo "prerelease=false" >> $GITHUB_OUTPUT
-            echo "name=Ori $VERSION" >> $GITHUB_OUTPUT
-            echo "This is a stable release"
-          fi
-
-      - name: Upload artifacts to release
-        uses: softprops/action-gh-release@v2
-        with:
-          name: ${{ steps.release_type.outputs.name }}
-          files: |
-            artifacts/*
-          prerelease: ${{ steps.release_type.outputs.prerelease }}
-          make_latest: ${{ steps.release_type.outputs.prerelease != 'true' }}
+          case "$(gh release view "$TAG" --json isDraft --jq .isDraft)" in
+            false) exit ;;
+            true) gh release delete "$TAG" --yes ;;
+          esac
+          gh release create "$TAG" --verify-tag --latest --title "Ori ${TAG#v} (experimental)" --notes-file notes.md files/*
+        working-directory: made
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          TAG: ${{ github.ref_name }}

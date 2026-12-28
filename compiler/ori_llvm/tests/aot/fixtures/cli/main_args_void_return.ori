@@ -1,3 +1,0 @@
-@main (args: [str]) -> void = {
-    let _ = args.len();
-}

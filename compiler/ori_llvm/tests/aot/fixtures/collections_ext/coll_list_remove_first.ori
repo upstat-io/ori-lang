@@ -1,5 +1,0 @@
-@main () -> int = {
-    let xs = [1, 2, 3];
-    let ys = xs.remove(0);
-    if ys.length() == 2 && ys.first().unwrap() == 2 then 0 else 1
-}

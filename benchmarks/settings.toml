@@ -1,0 +1,121 @@
+# How often everything is measured, and what a compiler or a program may use while it runs.
+
+# Every round builds and runs each program anew with each build, one after the other. What is kept is the middle of all
+# rounds, with the smallest and the largest beside it.
+rounds = 3
+# A program that solves no task stands for itself: no others even out a sample of it that is slow by chance. So it gets
+# more rounds.
+rounds_alone = 5
+# Once its rounds have taken this long, a program gets no further ones. There are always two, since the second one shows
+# whether a build gives the same bytes again.
+enough_seconds = 600
+# Whoever measures on a machine holds a lock on the file `measuring.lock` in the runtime folder of the person there. This
+# is how long a run keeps it before all others who wait for it get their turn. A round that has begun is done first.
+turn_seconds = 600
+
+# What a compiler may use for one build. Its processes are not counted, because outside of a sandbox that number holds
+# everything that the same person runs.
+[compiling]
+seconds = 300
+processor_seconds = 600
+memory_mib = 32768
+file_mib = 4096
+
+# What a program may use. Programs run in a sandbox without a network, and see nothing but the system's libraries and an
+# empty folder. The size of a file is also that of the folder, and of what a program prints. The clock runs longer than the
+# processor's time, because other work may slow a program down.
+[running]
+seconds = 120
+processor_seconds = 60
+memory_mib = 4096
+file_mib = 16
+processes = 64
+
+# A run on another machine keeps everything in this folder below the home folder there, and removes it at the end.
+[elsewhere]
+folder = "ori-lang-test"
+
+# Where the tasks and the published programs come from.
+[source]
+name = "RosettaCodeData"
+url = "https://github.com/acmeism/RosettaCodeData"
+commit = "1d475861d7141ef2fafff293d9339f56e4b0f5db"
+license = "GNU Free Documentation License 1.3"
+# The first and the last letter of the tasks that are taken.
+first = "A"
+last = "E"
+# The language whose programs are taken, and the editions that are tried for them, the preferred one first.
+language = "Rust"
+editions = ["2024", "2021", "2018", "2015"]
+# The programs that end with an error on purpose. Any other one that does so only lacks something here, such as a file, an
+# argument or a network, and shows nothing that could be compared.
+failing = ["exceptions-catch-an-exception-thrown-in-a-nested-call"]
+
+# One large program, made of our own ones. It holds all of them again and again, with other numbers in every copy, so
+# that no function is there twice. Only the first copy runs, and without those that take longer than a moment or end the
+# whole program.
+[large]
+lines = 100000
+only_built = [
+    "abelian-sandpile-model",
+    "abundant-deficient-and-perfect-number-classifications",
+    "abundant-odd-numbers",
+    "achilles-numbers",
+    "ackermann-function",
+    "additive-primes",
+    "aliquot-sequence-classifications",
+    "almost-prime",
+    "amicable-pairs",
+    "anonymous-recursion",
+    "anti-primes",
+    "arithmetic-numbers",
+    "attractive-numbers",
+    "babylonian-spiral",
+    "balanced-ternary",
+    "bell-numbers",
+    "binary-coded-decimal",
+    "bitcoin-address-validation",
+    "blum-integer",
+    "boustrophedon-transform",
+    "brazilian-numbers",
+    "brilliant-numbers",
+    "calkin-wilf-sequence",
+    "call-a-function",
+    "carmichael-lambda-function",
+    "casting-out-nines",
+    "catalan-numbers",
+    "catalan-numbers-pascals-triangle",
+    "chernicks-carmichael-numbers",
+    "chowla-numbers",
+    "colorful-numbers",
+    "combinations",
+    "combinations-with-repetitions-square-digit-chain",
+    "composite-numbers-k-with-no-single-digit-factors-whose-factors-are-all-substrings-of-k",
+    "consecutive-primes-with-ascending-or-descending-differences",
+    "conways-game-of-life",
+    "coprimes",
+    "cramers-rule",
+    "cuban-primes",
+    "cut-a-rectangle",
+    "cyclops-numbers",
+    "de-polignac-numbers",
+    "determinant-and-permanent",
+    "dice-game-probabilities",
+    "digit-fifth-powers",
+    "disarium-numbers",
+    "dominoes",
+    "dot-product",
+    "double-twin-primes",
+    "eban-numbers",
+    "egyptian-division",
+    "elementary-cellular-automaton",
+    "emirp-primes",
+    "erd-s-nicolas-numbers",
+    "erd-s-primes",
+    "esthetic-numbers",
+    "ethiopian-multiplication",
+    "eulers-sum-of-powers-conjecture",
+    "even-numbers-which-cannot-be-expressed-as-the-sum-of-two-twin-primes",
+    "execute-computer-zero",
+    "extensible-prime-generator",
+]

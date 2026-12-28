@@ -1,5 +1,0 @@
-@main () -> int = {
-    let xs = [10, 20, 30];
-    let n = xs.len();
-    if n == 3 then 0 else 1
-}

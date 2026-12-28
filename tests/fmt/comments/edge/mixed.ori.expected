@@ -1,6 +1,0 @@
-// #Description of the function.
-// * x: The input value.
-// Regular comment
-// Another regular comment
-// Yet another regular comment
-@identity (x: int) -> int = x;

@@ -1,0 +1,173 @@
+# The programs in `programs`, in the order in which the website shows them.
+#
+# `ends` is the exit status that a program has to have, 0 if nothing is said, or the signal that ends it as a negative number.
+# `prints` is what it has to print. `comes` names the version that is to bring what it needs, and `wrong` the error that a
+# program with a mistake has to be refused with. `named` is what the notes of the version call it, so that they can lead to it.
+#
+# `missing` is what no single program can show. `asks` are the options that ori refuses for as long as it is missing.
+
+[[missing]]
+title = "Cargo"
+asks = ["--print=file-names"]
+comes = "0.3.0"
+
+[[missing]]
+title = "Crates and libraries"
+asks = ["--crate-type=lib"]
+comes = "0.16.0"
+
+[[example]]
+name = "recursion"
+title = "Functions and recursion"
+named = "recursion"
+ends = 120
+
+[[example]]
+name = "integers"
+title = "8-bit to 64-bit integers"
+named = "integers"
+ends = 14
+
+[[example]]
+name = "loops"
+title = "Loops, labels and `break` with a value"
+named = "labels"
+ends = 60
+
+[[example]]
+name = "methods"
+title = "Traits and methods, without generics"
+named = "traits"
+ends = 7
+
+[[example]]
+name = "macros"
+title = "Macros"
+named = "`macro_rules!`"
+ends = 42
+
+[[example]]
+name = "modules"
+title = "Modules and `cfg`"
+named = "modules"
+ends = 64
+
+[[example]]
+name = "letters"
+title = "Characters and C functions"
+named = "C libraries"
+prints = "abcde\n"
+
+[[example]]
+name = "overflow"
+title = "Overflow aborts the program"
+ends = -4
+
+[[example]]
+name = "types"
+title = "Type errors"
+wrong = "E0308"
+
+[[example]]
+name = "unset"
+title = "Uninitialized variables"
+wrong = "E0381"
+
+[[example]]
+name = "structs"
+title = "Structs"
+named = "structs"
+ends = 25
+comes = "0.2.0"
+
+[[example]]
+name = "arrays"
+title = "Arrays"
+named = "arrays"
+ends = 41
+comes = "0.2.0"
+
+[[example]]
+name = "references"
+title = "References"
+named = "references"
+ends = 42
+comes = "0.2.0"
+
+[[example]]
+name = "enums"
+title = "Enums and `match`"
+named = "enums"
+ends = 29
+comes = "0.3.0"
+
+[[example]]
+name = "generics"
+title = "Generics"
+named = "generics"
+ends = 102
+comes = "0.2.0"
+
+[[example]]
+name = "closures"
+title = "Closures"
+named = "closures"
+ends = 42
+comes = "0.3.0"
+
+[[example]]
+name = "panics"
+title = "Panics with a message"
+named = "`panic!`"
+ends = -4
+comes = "0.3.0"
+
+[[example]]
+name = "hello"
+title = "The standard library"
+named = "`std`"
+prints = "Hello, world!\n"
+comes = "0.15.0"
+
+[[example]]
+name = "for"
+title = "`for` loops and iterators"
+named = "`for`"
+ends = 45
+comes = "0.15.0"
+
+[[example]]
+name = "floats"
+title = "Floating-point numbers"
+named = "floating-point numbers"
+ends = 28
+comes = "0.2.0"
+
+# Functions whose way from the source to machine code is shown.
+
+[[picture]]
+name = "fibonacci"
+program = "fibonacci"
+function = "fibonacci"
+options = ["-C", "overflow-checks=off"]
+
+[[picture]]
+name = "gcd"
+program = "gcd"
+function = "gcd"
+
+[[picture]]
+name = "larger"
+program = "shapes"
+function = "larger"
+
+[[picture]]
+name = "combine"
+program = "shapes"
+function = "combine"
+options = ["-C", "overflow-checks=off"]
+
+[[picture]]
+name = "greet"
+program = "shapes"
+function = "greet"

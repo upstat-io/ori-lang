@@ -1,4 +1,0 @@
-@main () -> int = {
-    let m = {"x": 1, "y": 2};
-    if m.length() == 2 then 0 else 1
-}

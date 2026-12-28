@@ -1,5 +1,0 @@
-use "./nonexistent_module" { some_function }
-
-@main () -> void = {
-    some_function()
-}

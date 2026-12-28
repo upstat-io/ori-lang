@@ -1,7 +1,0 @@
-// No-parameter lambda
-// Spec: 06-expressions.md § Lambdas
-
-@get_value () -> int = {
-    let f = () -> 42;
-    f()
-}

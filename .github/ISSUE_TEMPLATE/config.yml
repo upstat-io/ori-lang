@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: A question or an idea
+    url: https://github.com/upstat-io/ori-lang/discussions
+    about: These have their place in the discussions.
+  - name: A weakness that somebody could use against others
+    url: https://github.com/upstat-io/ori-lang/security/advisories/new
+    about: Only those who look after Ori can read it there.

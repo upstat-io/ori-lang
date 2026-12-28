@@ -1,0 +1,2391 @@
+# The tasks, as `benchmarks import` found them in the collection.
+
+[[task]]
+id = "A+B"
+title = "A+B"
+url = "https://rosettacode.org/wiki/A%2BB"
+
+[[task]]
+id = "A-search-algorithm"
+title = "A* search algorithm"
+url = "https://rosettacode.org/wiki/A*_search_algorithm"
+
+[[task]]
+id = "ABC-correlation"
+title = "ABC correlation"
+url = "https://rosettacode.org/wiki/ABC_correlation"
+
+[[task]]
+id = "ABC-incremental-counts"
+title = "ABC incremental counts"
+url = "https://rosettacode.org/wiki/ABC_incremental_counts"
+
+[[task]]
+id = "ABC-problem"
+title = "ABC problem"
+url = "https://rosettacode.org/wiki/ABC_problem"
+
+[[task]]
+id = "ABC-words"
+title = "ABC words"
+url = "https://rosettacode.org/wiki/ABC_words"
+
+[[task]]
+id = "ADFGVX-cipher"
+title = "ADFGVX cipher"
+url = "https://rosettacode.org/wiki/ADFGVX_cipher"
+
+[[task]]
+id = "AKS-test-for-primes"
+title = "AKS test for primes"
+url = "https://rosettacode.org/wiki/AKS_test_for_primes"
+
+[[task]]
+id = "ASCII-art-diagram-converter"
+title = "ASCII art diagram converter"
+url = "https://rosettacode.org/wiki/ASCII_art_diagram_converter"
+
+[[task]]
+id = "ASCII-control-characters"
+title = "ASCII control characters"
+url = "https://rosettacode.org/wiki/ASCII_control_characters"
+
+[[task]]
+id = "AVL-tree"
+title = "AVL tree"
+url = "https://rosettacode.org/wiki/AVL_tree"
+
+[[task]]
+id = "Abbreviations-automatic"
+title = "Abbreviations, automatic"
+url = "https://rosettacode.org/wiki/Abbreviations,_automatic"
+
+[[task]]
+id = "Abbreviations-easy"
+title = "Abbreviations, easy"
+url = "https://rosettacode.org/wiki/Abbreviations,_easy"
+
+[[task]]
+id = "Abbreviations-simple"
+title = "Abbreviations, simple"
+url = "https://rosettacode.org/wiki/Abbreviations,_simple"
+
+[[task]]
+id = "Abelian-sandpile-model"
+title = "Abelian sandpile model"
+url = "https://rosettacode.org/wiki/Abelian_sandpile_model"
+
+[[task]]
+id = "Abelian-sandpile-model-Identity"
+title = "Abelian sandpile model/Identity"
+url = "https://rosettacode.org/wiki/Abelian_sandpile_model/Identity"
+
+[[task]]
+id = "Abstract-type"
+title = "Abstract type"
+url = "https://rosettacode.org/wiki/Abstract_type"
+
+[[task]]
+id = "Abundant-deficient-and-perfect-number-classifications"
+title = "Abundant, deficient and perfect number classifications"
+url = "https://rosettacode.org/wiki/Abundant,_deficient_and_perfect_number_classifications"
+
+[[task]]
+id = "Abundant-odd-numbers"
+title = "Abundant odd numbers"
+url = "https://rosettacode.org/wiki/Abundant_odd_numbers"
+
+[[task]]
+id = "Accumulator-factory"
+title = "Accumulator factory"
+url = "https://rosettacode.org/wiki/Accumulator_factory"
+
+[[task]]
+id = "Achilles-numbers"
+title = "Achilles numbers"
+url = "https://rosettacode.org/wiki/Achilles_numbers"
+
+[[task]]
+id = "Ackermann-function"
+title = "Ackermann function"
+url = "https://rosettacode.org/wiki/Ackermann_function"
+
+[[task]]
+id = "Active-Directory-Connect"
+title = "Active Directory/Connect"
+url = "https://rosettacode.org/wiki/Active_Directory/Connect"
+
+[[task]]
+id = "Active-Directory-Search-for-a-user"
+title = "Active Directory/Search for a user"
+url = "https://rosettacode.org/wiki/Active_Directory/Search_for_a_user"
+
+[[task]]
+id = "Active-object"
+title = "Active object"
+url = "https://rosettacode.org/wiki/Active_object"
+
+[[task]]
+id = "Add-a-variable-to-a-class-instance-at-runtime"
+title = "Add a variable to a class instance at runtime"
+url = "https://rosettacode.org/wiki/Add_a_variable_to_a_class_instance_at_runtime"
+
+[[task]]
+id = "Addition-chain-exponentiation"
+title = "Addition-chain exponentiation"
+url = "https://rosettacode.org/wiki/Addition-chain_exponentiation"
+
+[[task]]
+id = "Addition-chains"
+title = "Addition chains"
+url = "https://rosettacode.org/wiki/Addition_chains"
+
+[[task]]
+id = "Additive-primes"
+title = "Additive primes"
+url = "https://rosettacode.org/wiki/Additive_primes"
+
+[[task]]
+id = "Address-of-a-variable"
+title = "Address of a variable"
+url = "https://rosettacode.org/wiki/Address_of_a_variable"
+
+[[task]]
+id = "Aho-Corasick-algorithm"
+title = "Aho–Corasick algorithm"
+url = "https://rosettacode.org/wiki/Aho%E2%80%93Corasick_algorithm"
+
+[[task]]
+id = "Air-mass"
+title = "Air mass"
+url = "https://rosettacode.org/wiki/Air_mass"
+
+[[task]]
+id = "Algebraic-data-types"
+title = "Algebraic data types"
+url = "https://rosettacode.org/wiki/Algebraic_data_types"
+
+[[task]]
+id = "Align-columns"
+title = "Align columns"
+url = "https://rosettacode.org/wiki/Align_columns"
+
+[[task]]
+id = "Aliquot-sequence-classifications"
+title = "Aliquot sequence classifications"
+url = "https://rosettacode.org/wiki/Aliquot_sequence_classifications"
+
+[[task]]
+id = "Almkvist-Giullera-formula-for-pi"
+title = "Almkvist-Giullera formula for pi"
+url = "https://rosettacode.org/wiki/Almkvist-Giullera_formula_for_pi"
+
+[[task]]
+id = "Almost-prime"
+title = "Almost prime"
+url = "https://rosettacode.org/wiki/Almost_prime"
+
+[[task]]
+id = "Alternade-words"
+title = "Alternade words"
+url = "https://rosettacode.org/wiki/Alternade_words"
+
+[[task]]
+id = "Amb"
+title = "Amb"
+url = "https://rosettacode.org/wiki/Amb"
+
+[[task]]
+id = "Amicable-pairs"
+title = "Amicable pairs"
+url = "https://rosettacode.org/wiki/Amicable_pairs"
+
+[[task]]
+id = "Anadromes"
+title = "Anadromes"
+url = "https://rosettacode.org/wiki/Anadromes"
+
+[[task]]
+id = "Anagram-generator"
+title = "Anagram generator"
+url = "https://rosettacode.org/wiki/Anagram_generator"
+
+[[task]]
+id = "Anagrams"
+title = "Anagrams"
+url = "https://rosettacode.org/wiki/Anagrams"
+
+[[task]]
+id = "Anagrams-Deranged-anagrams"
+title = "Anagrams/Deranged anagrams"
+url = "https://rosettacode.org/wiki/Anagrams/Deranged_anagrams"
+
+[[task]]
+id = "Anaprimes"
+title = "Anaprimes"
+url = "https://rosettacode.org/wiki/Anaprimes"
+
+[[task]]
+id = "Angle-difference-between-two-bearings"
+title = "Angle difference between two bearings"
+url = "https://rosettacode.org/wiki/Angle_difference_between_two_bearings"
+
+[[task]]
+id = "Angles-geometric-normalization-and-conversion"
+title = "Angles (geometric), normalization and conversion"
+url = "https://rosettacode.org/wiki/Angles_(geometric),_normalization_and_conversion"
+
+[[task]]
+id = "Animate-a-pendulum"
+title = "Animate a pendulum"
+url = "https://rosettacode.org/wiki/Animate_a_pendulum"
+
+[[task]]
+id = "Animated-Spinners"
+title = "Animated Spinners"
+url = "https://rosettacode.org/wiki/Animated_Spinners"
+
+[[task]]
+id = "Animation"
+title = "Animation"
+url = "https://rosettacode.org/wiki/Animation"
+
+[[task]]
+id = "Anonymous-recursion"
+title = "Anonymous recursion"
+url = "https://rosettacode.org/wiki/Anonymous_recursion"
+
+[[task]]
+id = "Anti-primes"
+title = "Anti-primes"
+url = "https://rosettacode.org/wiki/Anti-primes"
+
+[[task]]
+id = "Ap-rys-constant"
+title = "Apéry's constant"
+url = "https://rosettacode.org/wiki/Ap%C3%A9ry's_constant"
+
+[[task]]
+id = "Append-a-record-to-the-end-of-a-text-file"
+title = "Append a record to the end of a text file"
+url = "https://rosettacode.org/wiki/Append_a_record_to_the_end_of_a_text_file"
+
+[[task]]
+id = "Append-numbers-at-same-position-in-strings"
+title = "Append numbers at same position in strings"
+url = "https://rosettacode.org/wiki/Append_numbers_at_same_position_in_strings"
+
+[[task]]
+id = "Apply-a-callback-to-an-array"
+title = "Apply a callback to an array"
+url = "https://rosettacode.org/wiki/Apply_a_callback_to_an_array"
+
+[[task]]
+id = "Apply-a-digital-filter-direct-form-II-transposed-"
+title = "Apply a digital filter (direct form II transposed)"
+url = "https://rosettacode.org/wiki/Apply_a_digital_filter_(direct_form_II_transposed)"
+
+[[task]]
+id = "Approximate-equality"
+title = "Approximate equality"
+url = "https://rosettacode.org/wiki/Approximate_equality"
+
+[[task]]
+id = "Arbitrary-precision-integers-included-"
+title = "Arbitrary-precision integers (included)"
+url = "https://rosettacode.org/wiki/Arbitrary-precision_integers_(included)"
+
+[[task]]
+id = "Archimedean-spiral"
+title = "Archimedean spiral"
+url = "https://rosettacode.org/wiki/Archimedean_spiral"
+
+[[task]]
+id = "Arena-storage-pool"
+title = "Arena storage pool"
+url = "https://rosettacode.org/wiki/Arena_storage_pool"
+
+[[task]]
+id = "Arithmetic-Complex"
+title = "Arithmetic/Complex"
+url = "https://rosettacode.org/wiki/Arithmetic/Complex"
+
+[[task]]
+id = "Arithmetic-Integer"
+title = "Arithmetic/Integer"
+url = "https://rosettacode.org/wiki/Arithmetic/Integer"
+
+[[task]]
+id = "Arithmetic-Rational"
+title = "Arithmetic/Rational"
+url = "https://rosettacode.org/wiki/Arithmetic/Rational"
+
+[[task]]
+id = "Arithmetic-coding-As-a-generalized-change-of-radix"
+title = "Arithmetic coding/As a generalized change of radix"
+url = "https://rosettacode.org/wiki/Arithmetic_coding/As_a_generalized_change_of_radix"
+
+[[task]]
+id = "Arithmetic-derivative"
+title = "Arithmetic derivative"
+url = "https://rosettacode.org/wiki/Arithmetic_derivative"
+
+[[task]]
+id = "Arithmetic-evaluation"
+title = "Arithmetic evaluation"
+url = "https://rosettacode.org/wiki/Arithmetic_evaluation"
+
+[[task]]
+id = "Arithmetic-geometric-mean"
+title = "Arithmetic-geometric mean"
+url = "https://rosettacode.org/wiki/Arithmetic-geometric_mean"
+
+[[task]]
+id = "Arithmetic-geometric-mean-Calculate-Pi"
+title = "Arithmetic-geometric mean/Calculate Pi"
+url = "https://rosettacode.org/wiki/Arithmetic-geometric_mean/Calculate_Pi"
+
+[[task]]
+id = "Arithmetic-numbers"
+title = "Arithmetic numbers"
+url = "https://rosettacode.org/wiki/Arithmetic_numbers"
+
+[[task]]
+id = "Array-concatenation"
+title = "Array concatenation"
+url = "https://rosettacode.org/wiki/Array_concatenation"
+
+[[task]]
+id = "Array-length"
+title = "Array length"
+url = "https://rosettacode.org/wiki/Array_length"
+
+[[task]]
+id = "Arrays"
+title = "Arrays"
+url = "https://rosettacode.org/wiki/Arrays"
+
+[[task]]
+id = "Ascending-primes"
+title = "Ascending primes"
+url = "https://rosettacode.org/wiki/Ascending_primes"
+
+[[task]]
+id = "Aspect-oriented-programming"
+title = "Aspect oriented programming"
+url = "https://rosettacode.org/wiki/Aspect_oriented_programming"
+
+[[task]]
+id = "Assertions"
+title = "Assertions"
+url = "https://rosettacode.org/wiki/Assertions"
+
+[[task]]
+id = "Assertions-in-design-by-contract"
+title = "Assertions in design by contract"
+url = "https://rosettacode.org/wiki/Assertions_in_design_by_contract"
+
+[[task]]
+id = "Associative-array-Creation"
+title = "Associative array/Creation"
+url = "https://rosettacode.org/wiki/Associative_array/Creation"
+
+[[task]]
+id = "Associative-array-Iteration"
+title = "Associative array/Iteration"
+url = "https://rosettacode.org/wiki/Associative_array/Iteration"
+
+[[task]]
+id = "Associative-array-Merging"
+title = "Associative array/Merging"
+url = "https://rosettacode.org/wiki/Associative_array/Merging"
+
+[[task]]
+id = "Atomic-updates"
+title = "Atomic updates"
+url = "https://rosettacode.org/wiki/Atomic_updates"
+
+[[task]]
+id = "Attractive-numbers"
+title = "Attractive numbers"
+url = "https://rosettacode.org/wiki/Attractive_numbers"
+
+[[task]]
+id = "Audio-alarm"
+title = "Audio alarm"
+url = "https://rosettacode.org/wiki/Audio_alarm"
+
+[[task]]
+id = "Audio-frequency-generator"
+title = "Audio frequency generator"
+url = "https://rosettacode.org/wiki/Audio_frequency_generator"
+
+[[task]]
+id = "Audio-overlap-loop"
+title = "Audio overlap loop"
+url = "https://rosettacode.org/wiki/Audio_overlap_loop"
+
+[[task]]
+id = "Autogram-checker"
+title = "Autogram checker"
+url = "https://rosettacode.org/wiki/Autogram_checker"
+
+[[task]]
+id = "Average-loop-length"
+title = "Average loop length"
+url = "https://rosettacode.org/wiki/Average_loop_length"
+
+[[task]]
+id = "Averages-Arithmetic-mean"
+title = "Averages/Arithmetic mean"
+url = "https://rosettacode.org/wiki/Averages/Arithmetic_mean"
+
+[[task]]
+id = "Averages-Mean-angle"
+title = "Averages/Mean angle"
+url = "https://rosettacode.org/wiki/Averages/Mean_angle"
+
+[[task]]
+id = "Averages-Mean-time-of-day"
+title = "Averages/Mean time of day"
+url = "https://rosettacode.org/wiki/Averages/Mean_time_of_day"
+
+[[task]]
+id = "Averages-Median"
+title = "Averages/Median"
+url = "https://rosettacode.org/wiki/Averages/Median"
+
+[[task]]
+id = "Averages-Mode"
+title = "Averages/Mode"
+url = "https://rosettacode.org/wiki/Averages/Mode"
+
+[[task]]
+id = "Averages-Pythagorean-means"
+title = "Averages/Pythagorean means"
+url = "https://rosettacode.org/wiki/Averages/Pythagorean_means"
+
+[[task]]
+id = "Averages-Root-mean-square"
+title = "Averages/Root mean square"
+url = "https://rosettacode.org/wiki/Averages/Root_mean_square"
+
+[[task]]
+id = "Averages-Simple-moving-average"
+title = "Averages/Simple moving average"
+url = "https://rosettacode.org/wiki/Averages/Simple_moving_average"
+
+[[task]]
+id = "B-spline"
+title = "B-spline"
+url = "https://rosettacode.org/wiki/B-spline"
+
+[[task]]
+id = "B-zier-curves-Intersections"
+title = "Bézier curves/Intersections"
+url = "https://rosettacode.org/wiki/B%C3%A9zier_curves/Intersections"
+
+[[task]]
+id = "Babbage-problem"
+title = "Babbage problem"
+url = "https://rosettacode.org/wiki/Babbage_problem"
+
+[[task]]
+id = "Babylonian-spiral"
+title = "Babylonian spiral"
+url = "https://rosettacode.org/wiki/Babylonian_spiral"
+
+[[task]]
+id = "Bacon-cipher"
+title = "Bacon cipher"
+url = "https://rosettacode.org/wiki/Bacon_cipher"
+
+[[task]]
+id = "Balanced-brackets"
+title = "Balanced brackets"
+url = "https://rosettacode.org/wiki/Balanced_brackets"
+
+[[task]]
+id = "Balanced-ternary"
+title = "Balanced ternary"
+url = "https://rosettacode.org/wiki/Balanced_ternary"
+
+[[task]]
+id = "Bankers-algorithm"
+title = "Banker's algorithm"
+url = "https://rosettacode.org/wiki/Banker's_algorithm"
+
+[[task]]
+id = "Barnsley-fern"
+title = "Barnsley fern"
+url = "https://rosettacode.org/wiki/Barnsley_fern"
+
+[[task]]
+id = "Base-16-numbers-needing-a-to-f"
+title = "Base 16 numbers needing a to f"
+url = "https://rosettacode.org/wiki/Base_16_numbers_needing_a_to_f"
+
+[[task]]
+id = "Base58Check-encoding"
+title = "Base58Check encoding"
+url = "https://rosettacode.org/wiki/Base58Check_encoding"
+
+[[task]]
+id = "Base64-decode-data"
+title = "Base64 decode data"
+url = "https://rosettacode.org/wiki/Base64_decode_data"
+
+[[task]]
+id = "Base64-encode-data"
+title = "Base64 encode data"
+url = "https://rosettacode.org/wiki/Base64_encode_data"
+
+[[task]]
+id = "Bell-numbers"
+title = "Bell numbers"
+url = "https://rosettacode.org/wiki/Bell_numbers"
+
+[[task]]
+id = "Benfords-law"
+title = "Benford's law"
+url = "https://rosettacode.org/wiki/Benford's_law"
+
+[[task]]
+id = "Berlekamp-Massey-algorithm"
+title = "Berlekamp–Massey algorithm"
+url = "https://rosettacode.org/wiki/Berlekamp%E2%80%93Massey_algorithm"
+
+[[task]]
+id = "Bernoulli-numbers"
+title = "Bernoulli numbers"
+url = "https://rosettacode.org/wiki/Bernoulli_numbers"
+
+[[task]]
+id = "Bernoullis-triangle"
+title = "Bernoulli's triangle"
+url = "https://rosettacode.org/wiki/Bernoulli's_triangle"
+
+[[task]]
+id = "Bernstein-basis-polynomials"
+title = "Bernstein basis polynomials"
+url = "https://rosettacode.org/wiki/Bernstein_basis_polynomials"
+
+[[task]]
+id = "Best-shuffle"
+title = "Best shuffle"
+url = "https://rosettacode.org/wiki/Best_shuffle"
+
+[[task]]
+id = "Bifid-cipher"
+title = "Bifid cipher"
+url = "https://rosettacode.org/wiki/Bifid_cipher"
+
+[[task]]
+id = "Bilinear-interpolation"
+title = "Bilinear interpolation"
+url = "https://rosettacode.org/wiki/Bilinear_interpolation"
+
+[[task]]
+id = "Bin-given-limits"
+title = "Bin given limits"
+url = "https://rosettacode.org/wiki/Bin_given_limits"
+
+[[task]]
+id = "Binary-coded-decimal"
+title = "Binary coded decimal"
+url = "https://rosettacode.org/wiki/Binary_coded_decimal"
+
+[[task]]
+id = "Binary-digits"
+title = "Binary digits"
+url = "https://rosettacode.org/wiki/Binary_digits"
+
+[[task]]
+id = "Binary-search"
+title = "Binary search"
+url = "https://rosettacode.org/wiki/Binary_search"
+
+[[task]]
+id = "Binary-strings"
+title = "Binary strings"
+url = "https://rosettacode.org/wiki/Binary_strings"
+
+[[task]]
+id = "Binomial-transform"
+title = "Binomial transform"
+url = "https://rosettacode.org/wiki/Binomial_transform"
+
+[[task]]
+id = "Bioinformatics-Base-count"
+title = "Bioinformatics/Base count"
+url = "https://rosettacode.org/wiki/Bioinformatics/Base_count"
+
+[[task]]
+id = "Bioinformatics-Global-alignment"
+title = "Bioinformatics/Global alignment"
+url = "https://rosettacode.org/wiki/Bioinformatics/Global_alignment"
+
+[[task]]
+id = "Bioinformatics-Sequence-mutation"
+title = "Bioinformatics/Sequence mutation"
+url = "https://rosettacode.org/wiki/Bioinformatics/Sequence_mutation"
+
+[[task]]
+id = "Bioinformatics-Subsequence"
+title = "Bioinformatics/Subsequence"
+url = "https://rosettacode.org/wiki/Bioinformatics/Subsequence"
+
+[[task]]
+id = "Biorhythms"
+title = "Biorhythms"
+url = "https://rosettacode.org/wiki/Biorhythms"
+
+[[task]]
+id = "Birthday-problem"
+title = "Birthday problem"
+url = "https://rosettacode.org/wiki/Birthday_problem"
+
+[[task]]
+id = "Bitcoin-address-validation"
+title = "Bitcoin/address validation"
+url = "https://rosettacode.org/wiki/Bitcoin/address_validation"
+
+[[task]]
+id = "Bitcoin-public-point-to-address"
+title = "Bitcoin/public point to address"
+url = "https://rosettacode.org/wiki/Bitcoin/public_point_to_address"
+
+[[task]]
+id = "Bitmap"
+title = "Bitmap"
+url = "https://rosettacode.org/wiki/Bitmap"
+
+[[task]]
+id = "Bitmap-B-zier-curves-Cubic"
+title = "Bitmap/Bézier curves/Cubic"
+url = "https://rosettacode.org/wiki/Bitmap/B%C3%A9zier_curves/Cubic"
+
+[[task]]
+id = "Bitmap-B-zier-curves-Quadratic"
+title = "Bitmap/Bézier curves/Quadratic"
+url = "https://rosettacode.org/wiki/Bitmap/B%C3%A9zier_curves/Quadratic"
+
+[[task]]
+id = "Bitmap-Bresenhams-line-algorithm"
+title = "Bitmap/Bresenham's line algorithm"
+url = "https://rosettacode.org/wiki/Bitmap/Bresenham's_line_algorithm"
+
+[[task]]
+id = "Bitmap-Flood-fill"
+title = "Bitmap/Flood fill"
+url = "https://rosettacode.org/wiki/Bitmap/Flood_fill"
+
+[[task]]
+id = "Bitmap-Histogram"
+title = "Bitmap/Histogram"
+url = "https://rosettacode.org/wiki/Bitmap/Histogram"
+
+[[task]]
+id = "Bitmap-Midpoint-circle-algorithm"
+title = "Bitmap/Midpoint circle algorithm"
+url = "https://rosettacode.org/wiki/Bitmap/Midpoint_circle_algorithm"
+
+[[task]]
+id = "Bitmap-PPM-conversion-through-a-pipe"
+title = "Bitmap/PPM conversion through a pipe"
+url = "https://rosettacode.org/wiki/Bitmap/PPM_conversion_through_a_pipe"
+
+[[task]]
+id = "Bitmap-Read-a-PPM-file"
+title = "Bitmap/Read a PPM file"
+url = "https://rosettacode.org/wiki/Bitmap/Read_a_PPM_file"
+
+[[task]]
+id = "Bitmap-Read-an-image-through-a-pipe"
+title = "Bitmap/Read an image through a pipe"
+url = "https://rosettacode.org/wiki/Bitmap/Read_an_image_through_a_pipe"
+
+[[task]]
+id = "Bitmap-Write-a-PPM-file"
+title = "Bitmap/Write a PPM file"
+url = "https://rosettacode.org/wiki/Bitmap/Write_a_PPM_file"
+
+[[task]]
+id = "Bitwise-IO"
+title = "Bitwise IO"
+url = "https://rosettacode.org/wiki/Bitwise_IO"
+
+[[task]]
+id = "Bitwise-operations"
+title = "Bitwise operations"
+url = "https://rosettacode.org/wiki/Bitwise_operations"
+
+[[task]]
+id = "Black-box"
+title = "Black box"
+url = "https://rosettacode.org/wiki/Black_box"
+
+[[task]]
+id = "Blackjack-strategy"
+title = "Blackjack strategy"
+url = "https://rosettacode.org/wiki/Blackjack_strategy"
+
+[[task]]
+id = "Blossom-algorithm"
+title = "Blossom algorithm"
+url = "https://rosettacode.org/wiki/Blossom_algorithm"
+
+[[task]]
+id = "Blum-integer"
+title = "Blum integer"
+url = "https://rosettacode.org/wiki/Blum_integer"
+
+[[task]]
+id = "Boids"
+title = "Boids"
+url = "https://rosettacode.org/wiki/Boids"
+
+[[task]]
+id = "Boolean-values"
+title = "Boolean values"
+url = "https://rosettacode.org/wiki/Boolean_values"
+
+[[task]]
+id = "Bor-vka-algorithm"
+title = "Borůvka algorithm"
+url = "https://rosettacode.org/wiki/Bor%C5%AFvka_algorithm"
+
+[[task]]
+id = "Boustrophedon-transform"
+title = "Boustrophedon transform"
+url = "https://rosettacode.org/wiki/Boustrophedon_transform"
+
+[[task]]
+id = "Box-the-compass"
+title = "Box the compass"
+url = "https://rosettacode.org/wiki/Box_the_compass"
+
+[[task]]
+id = "Boyer-Moore-string-search"
+title = "Boyer-Moore string search"
+url = "https://rosettacode.org/wiki/Boyer-Moore_string_search"
+
+[[task]]
+id = "Brace-expansion"
+title = "Brace expansion"
+url = "https://rosettacode.org/wiki/Brace_expansion"
+
+[[task]]
+id = "Brace-expansion-using-ranges"
+title = "Brace expansion using ranges"
+url = "https://rosettacode.org/wiki/Brace_expansion_using_ranges"
+
+[[task]]
+id = "Brazilian-numbers"
+title = "Brazilian numbers"
+url = "https://rosettacode.org/wiki/Brazilian_numbers"
+
+[[task]]
+id = "Break-OO-privacy"
+title = "Break OO privacy"
+url = "https://rosettacode.org/wiki/Break_OO_privacy"
+
+[[task]]
+id = "Brilliant-numbers"
+title = "Brilliant numbers"
+url = "https://rosettacode.org/wiki/Brilliant_numbers"
+
+[[task]]
+id = "Bron-Kerbosch-algorithm"
+title = "Bron–Kerbosch algorithm"
+url = "https://rosettacode.org/wiki/Bron%E2%80%93Kerbosch_algorithm"
+
+[[task]]
+id = "Brownian-tree"
+title = "Brownian tree"
+url = "https://rosettacode.org/wiki/Brownian_tree"
+
+[[task]]
+id = "Brzozowski-algebraic-method"
+title = "Brzozowski algebraic method"
+url = "https://rosettacode.org/wiki/Brzozowski_algebraic_method"
+
+[[task]]
+id = "Bulls-and-cows"
+title = "Bulls and cows"
+url = "https://rosettacode.org/wiki/Bulls_and_cows"
+
+[[task]]
+id = "Bulls-and-cows-Player"
+title = "Bulls and cows/Player"
+url = "https://rosettacode.org/wiki/Bulls_and_cows/Player"
+
+[[task]]
+id = "Burrows-Wheeler-transform"
+title = "Burrows–Wheeler transform"
+url = "https://rosettacode.org/wiki/Burrows%E2%80%93Wheeler_transform"
+
+[[task]]
+id = "CLI-based-maze-game"
+title = "CLI-based maze-game"
+url = "https://rosettacode.org/wiki/CLI-based_maze-game"
+
+[[task]]
+id = "CORDIC"
+title = "CORDIC"
+url = "https://rosettacode.org/wiki/CORDIC"
+
+[[task]]
+id = "CRC-32"
+title = "CRC-32"
+url = "https://rosettacode.org/wiki/CRC-32"
+
+[[task]]
+id = "CSV-data-manipulation"
+title = "CSV data manipulation"
+url = "https://rosettacode.org/wiki/CSV_data_manipulation"
+
+[[task]]
+id = "CSV-to-HTML-translation"
+title = "CSV to HTML translation"
+url = "https://rosettacode.org/wiki/CSV_to_HTML_translation"
+
+[[task]]
+id = "CUSIP"
+title = "CUSIP"
+url = "https://rosettacode.org/wiki/CUSIP"
+
+[[task]]
+id = "Caesar-cipher"
+title = "Caesar cipher"
+url = "https://rosettacode.org/wiki/Caesar_cipher"
+
+[[task]]
+id = "Calculating-the-value-of-e"
+title = "Calculating the value of e"
+url = "https://rosettacode.org/wiki/Calculating_the_value_of_e"
+
+[[task]]
+id = "Calendar"
+title = "Calendar"
+url = "https://rosettacode.org/wiki/Calendar"
+
+[[task]]
+id = "Calendar---for-REAL-programmers"
+title = 'Calendar - for "REAL" programmers'
+url = "https://rosettacode.org/wiki/Calendar_-_for_%22REAL%22_programmers"
+
+[[task]]
+id = "Calkin-Wilf-sequence"
+title = "Calkin-Wilf sequence"
+url = "https://rosettacode.org/wiki/Calkin-Wilf_sequence"
+
+[[task]]
+id = "Call-a-foreign-language-function"
+title = "Call a foreign-language function"
+url = "https://rosettacode.org/wiki/Call_a_foreign-language_function"
+
+[[task]]
+id = "Call-a-function"
+title = "Call a function"
+url = "https://rosettacode.org/wiki/Call_a_function"
+
+[[task]]
+id = "Call-a-function-in-a-shared-library"
+title = "Call a function in a shared library"
+url = "https://rosettacode.org/wiki/Call_a_function_in_a_shared_library"
+
+[[task]]
+id = "Call-an-object-method"
+title = "Call an object method"
+url = "https://rosettacode.org/wiki/Call_an_object_method"
+
+[[task]]
+id = "Calmo-numbers"
+title = "Calmo numbers"
+url = "https://rosettacode.org/wiki/Calmo_numbers"
+
+[[task]]
+id = "CalmoSoft-primes"
+title = "CalmoSoft primes"
+url = "https://rosettacode.org/wiki/CalmoSoft_primes"
+
+[[task]]
+id = "Camel-case-and-snake-case"
+title = "Camel case and snake case"
+url = "https://rosettacode.org/wiki/Camel_case_and_snake_case"
+
+[[task]]
+id = "Canny-edge-detector"
+title = "Canny edge detector"
+url = "https://rosettacode.org/wiki/Canny_edge_detector"
+
+[[task]]
+id = "Canonicalize-CIDR"
+title = "Canonicalize CIDR"
+url = "https://rosettacode.org/wiki/Canonicalize_CIDR"
+
+[[task]]
+id = "Cantor-set"
+title = "Cantor set"
+url = "https://rosettacode.org/wiki/Cantor_set"
+
+[[task]]
+id = "Card-shuffles"
+title = "Card shuffles"
+url = "https://rosettacode.org/wiki/Card_shuffles"
+
+[[task]]
+id = "Carmichael-3-strong-pseudoprimes"
+title = "Carmichael 3 strong pseudoprimes"
+url = "https://rosettacode.org/wiki/Carmichael_3_strong_pseudoprimes"
+
+[[task]]
+id = "Carmichael-lambda-function"
+title = "Carmichael lambda function"
+url = "https://rosettacode.org/wiki/Carmichael_lambda_function"
+
+[[task]]
+id = "Cartesian-product-of-two-or-more-lists"
+title = "Cartesian product of two or more lists"
+url = "https://rosettacode.org/wiki/Cartesian_product_of_two_or_more_lists"
+
+[[task]]
+id = "Case-sensitivity-of-identifiers"
+title = "Case-sensitivity of identifiers"
+url = "https://rosettacode.org/wiki/Case-sensitivity_of_identifiers"
+
+[[task]]
+id = "Casting-out-nines"
+title = "Casting out nines"
+url = "https://rosettacode.org/wiki/Casting_out_nines"
+
+[[task]]
+id = "Catalan-numbers"
+title = "Catalan numbers"
+url = "https://rosettacode.org/wiki/Catalan_numbers"
+
+[[task]]
+id = "Catalan-numbers-Pascals-triangle"
+title = "Catalan numbers/Pascal's triangle"
+url = "https://rosettacode.org/wiki/Catalan_numbers/Pascal's_triangle"
+
+[[task]]
+id = "Catamorphism"
+title = "Catamorphism"
+url = "https://rosettacode.org/wiki/Catamorphism"
+
+[[task]]
+id = "Catenoid-surface"
+title = "Catenoid surface"
+url = "https://rosettacode.org/wiki/Catenoid_surface"
+
+[[task]]
+id = "Catmull-Clark-subdivision-surface"
+title = "Catmull–Clark subdivision surface"
+url = "https://rosettacode.org/wiki/Catmull%E2%80%93Clark_subdivision_surface"
+
+[[task]]
+id = "Centre-and-radius-of-a-circle-passing-through-3-points-in-a-plane"
+title = "Centre and radius of a circle passing through 3 points in a plane"
+url = "https://rosettacode.org/wiki/Centre_and_radius_of_a_circle_passing_through_3_points_in_a_plane"
+
+[[task]]
+id = "Centroid-of-a-set-of-N-dimensional-points"
+title = "Centroid of a set of N-dimensional points"
+url = "https://rosettacode.org/wiki/Centroid_of_a_set_of_N-dimensional_points"
+
+[[task]]
+id = "Change-e-letters-to-i-in-words"
+title = "Change e letters to i in words"
+url = "https://rosettacode.org/wiki/Change_e_letters_to_i_in_words"
+
+[[task]]
+id = "Changeable-words"
+title = "Changeable words"
+url = "https://rosettacode.org/wiki/Changeable_words"
+
+[[task]]
+id = "Chaocipher"
+title = "Chaocipher"
+url = "https://rosettacode.org/wiki/Chaocipher"
+
+[[task]]
+id = "Chaos-game"
+title = "Chaos game"
+url = "https://rosettacode.org/wiki/Chaos_game"
+
+[[task]]
+id = "Character-codes"
+title = "Character codes"
+url = "https://rosettacode.org/wiki/Character_codes"
+
+[[task]]
+id = "Chat-server"
+title = "Chat server"
+url = "https://rosettacode.org/wiki/Chat_server"
+
+[[task]]
+id = "Chebyshev-coefficients"
+title = "Chebyshev coefficients"
+url = "https://rosettacode.org/wiki/Chebyshev_coefficients"
+
+[[task]]
+id = "Check-Machin-like-formulas"
+title = "Check Machin-like formulas"
+url = "https://rosettacode.org/wiki/Check_Machin-like_formulas"
+
+[[task]]
+id = "Check-if-a-polygon-overlaps-with-a-rectangle"
+title = "Check if a polygon overlaps with a rectangle"
+url = "https://rosettacode.org/wiki/Check_if_a_polygon_overlaps_with_a_rectangle"
+
+[[task]]
+id = "Check-if-two-polygons-overlap"
+title = "Check if two polygons overlap"
+url = "https://rosettacode.org/wiki/Check_if_two_polygons_overlap"
+
+[[task]]
+id = "Check-input-device-is-a-terminal"
+title = "Check input device is a terminal"
+url = "https://rosettacode.org/wiki/Check_input_device_is_a_terminal"
+
+[[task]]
+id = "Check-output-device-is-a-terminal"
+title = "Check output device is a terminal"
+url = "https://rosettacode.org/wiki/Check_output_device_is_a_terminal"
+
+[[task]]
+id = "Check-that-file-exists"
+title = "Check that file exists"
+url = "https://rosettacode.org/wiki/Check_that_file_exists"
+
+[[task]]
+id = "Checkpoint-synchronization"
+title = "Checkpoint synchronization"
+url = "https://rosettacode.org/wiki/Checkpoint_synchronization"
+
+[[task]]
+id = "Checksumcolor"
+title = "Checksumcolor"
+url = "https://rosettacode.org/wiki/Checksumcolor"
+
+[[task]]
+id = "Chemical-calculator"
+title = "Chemical calculator"
+url = "https://rosettacode.org/wiki/Chemical_calculator"
+
+[[task]]
+id = "Chernicks-Carmichael-numbers"
+title = "Chernick's Carmichael numbers"
+url = "https://rosettacode.org/wiki/Chernick's_Carmichael_numbers"
+
+[[task]]
+id = "Cheryls-birthday"
+title = "Cheryl's birthday"
+url = "https://rosettacode.org/wiki/Cheryl's_birthday"
+
+[[task]]
+id = "Chess-player"
+title = "Chess player"
+url = "https://rosettacode.org/wiki/Chess_player"
+
+[[task]]
+id = "Chinese-remainder-theorem"
+title = "Chinese remainder theorem"
+url = "https://rosettacode.org/wiki/Chinese_remainder_theorem"
+
+[[task]]
+id = "Chinese-zodiac"
+title = "Chinese zodiac"
+url = "https://rosettacode.org/wiki/Chinese_zodiac"
+
+[[task]]
+id = "Cholesky-decomposition"
+title = "Cholesky decomposition"
+url = "https://rosettacode.org/wiki/Cholesky_decomposition"
+
+[[task]]
+id = "Chowla-numbers"
+title = "Chowla numbers"
+url = "https://rosettacode.org/wiki/Chowla_numbers"
+
+[[task]]
+id = "Christofides-algorithm"
+title = "Christofides algorithm"
+url = "https://rosettacode.org/wiki/Christofides_algorithm"
+
+[[task]]
+id = "Chronological-order"
+title = "Chronological order"
+url = "https://rosettacode.org/wiki/Chronological_order"
+
+[[task]]
+id = "Church-numerals"
+title = "Church numerals"
+url = "https://rosettacode.org/wiki/Church_numerals"
+
+[[task]]
+id = "Cipollas-algorithm"
+title = "Cipolla's algorithm"
+url = "https://rosettacode.org/wiki/Cipolla's_algorithm"
+
+[[task]]
+id = "Circles-of-given-radius-through-two-points"
+title = "Circles of given radius through two points"
+url = "https://rosettacode.org/wiki/Circles_of_given_radius_through_two_points"
+
+[[task]]
+id = "Circular-primes"
+title = "Circular primes"
+url = "https://rosettacode.org/wiki/Circular_primes"
+
+[[task]]
+id = "Cistercian-numerals"
+title = "Cistercian numerals"
+url = "https://rosettacode.org/wiki/Cistercian_numerals"
+
+[[task]]
+id = "Classes"
+title = "Classes"
+url = "https://rosettacode.org/wiki/Classes"
+
+[[task]]
+id = "Closest-pair-problem"
+title = "Closest-pair problem"
+url = "https://rosettacode.org/wiki/Closest-pair_problem"
+
+[[task]]
+id = "Closures-Value-capture"
+title = "Closures/Value capture"
+url = "https://rosettacode.org/wiki/Closures/Value_capture"
+
+[[task]]
+id = "Cocke-Younger-Kasami-CYK-Algorithm"
+title = "Cocke–Younger–Kasami (CYK) Algorithm"
+url = "https://rosettacode.org/wiki/Cocke%E2%80%93Younger%E2%80%93Kasami_(CYK)_Algorithm"
+
+[[task]]
+id = "Code-Golf"
+title = "Code Golf"
+url = "https://rosettacode.org/wiki/Code_Golf"
+
+[[task]]
+id = "Code-segment-unload"
+title = "Code segment unload"
+url = "https://rosettacode.org/wiki/Code_segment_unload"
+
+[[task]]
+id = "Collect-and-sort-square-numbers-in-ascending-order-from-three-lists"
+title = "Collect and sort square numbers in ascending order from three lists"
+url = "https://rosettacode.org/wiki/Collect_and_sort_square_numbers_in_ascending_order_from_three_lists"
+
+[[task]]
+id = "Collections"
+title = "Collections"
+url = "https://rosettacode.org/wiki/Collections"
+
+[[task]]
+id = "Color-Difference-CIE-E2000"
+title = "Color Difference CIE ΔE2000"
+url = "https://rosettacode.org/wiki/Color_Difference_CIE_%CE%94E2000"
+
+[[task]]
+id = "Color-of-a-screen-pixel"
+title = "Color of a screen pixel"
+url = "https://rosettacode.org/wiki/Color_of_a_screen_pixel"
+
+[[task]]
+id = "Color-quantization"
+title = "Color quantization"
+url = "https://rosettacode.org/wiki/Color_quantization"
+
+[[task]]
+id = "Color-separation"
+title = "Color separation"
+url = "https://rosettacode.org/wiki/Color_separation"
+
+[[task]]
+id = "Color-wheel"
+title = "Color wheel"
+url = "https://rosettacode.org/wiki/Color_wheel"
+
+[[task]]
+id = "Colorful-numbers"
+title = "Colorful numbers"
+url = "https://rosettacode.org/wiki/Colorful_numbers"
+
+[[task]]
+id = "Colour-bars-Display"
+title = "Colour bars/Display"
+url = "https://rosettacode.org/wiki/Colour_bars/Display"
+
+[[task]]
+id = "Colour-pinstripe-Display"
+title = "Colour pinstripe/Display"
+url = "https://rosettacode.org/wiki/Colour_pinstripe/Display"
+
+[[task]]
+id = "Colour-pinstripe-Printer"
+title = "Colour pinstripe/Printer"
+url = "https://rosettacode.org/wiki/Colour_pinstripe/Printer"
+
+[[task]]
+id = "Combinations"
+title = "Combinations"
+url = "https://rosettacode.org/wiki/Combinations"
+
+[[task]]
+id = "Combinations-and-permutations"
+title = "Combinations and permutations"
+url = "https://rosettacode.org/wiki/Combinations_and_permutations"
+
+[[task]]
+id = "Combinations-with-repetitions"
+title = "Combinations with repetitions"
+url = "https://rosettacode.org/wiki/Combinations_with_repetitions"
+
+[[task]]
+id = "Combinations-with-repetitions-Square-digit-chain"
+title = "Combinations with repetitions/Square digit chain"
+url = "https://rosettacode.org/wiki/Combinations_with_repetitions/Square_digit_chain"
+
+[[task]]
+id = "Comma-quibbling"
+title = "Comma quibbling"
+url = "https://rosettacode.org/wiki/Comma_quibbling"
+
+[[task]]
+id = "Command-line-arguments"
+title = "Command-line arguments"
+url = "https://rosettacode.org/wiki/Command-line_arguments"
+
+[[task]]
+id = "Commatizing-numbers"
+title = "Commatizing numbers"
+url = "https://rosettacode.org/wiki/Commatizing_numbers"
+
+[[task]]
+id = "Comments"
+title = "Comments"
+url = "https://rosettacode.org/wiki/Comments"
+
+[[task]]
+id = "Common-list-elements"
+title = "Common list elements"
+url = "https://rosettacode.org/wiki/Common_list_elements"
+
+[[task]]
+id = "Common-sorted-list"
+title = "Common sorted list"
+url = "https://rosettacode.org/wiki/Common_sorted_list"
+
+[[task]]
+id = "Compare-a-list-of-strings"
+title = "Compare a list of strings"
+url = "https://rosettacode.org/wiki/Compare_a_list_of_strings"
+
+[[task]]
+id = "Compare-length-of-two-strings"
+title = "Compare length of two strings"
+url = "https://rosettacode.org/wiki/Compare_length_of_two_strings"
+
+[[task]]
+id = "Compare-sorting-algorithms-performance"
+title = "Compare sorting algorithms' performance"
+url = "https://rosettacode.org/wiki/Compare_sorting_algorithms'_performance"
+
+[[task]]
+id = "Compile-time-calculation"
+title = "Compile-time calculation"
+url = "https://rosettacode.org/wiki/Compile-time_calculation"
+
+[[task]]
+id = "Compiler-AST-interpreter"
+title = "Compiler/AST interpreter"
+url = "https://rosettacode.org/wiki/Compiler/AST_interpreter"
+
+[[task]]
+id = "Compiler-Preprocessor"
+title = "Compiler/Preprocessor"
+url = "https://rosettacode.org/wiki/Compiler/Preprocessor"
+
+[[task]]
+id = "Compiler-Simple-file-inclusion-pre-processor"
+title = "Compiler/Simple file inclusion pre processor"
+url = "https://rosettacode.org/wiki/Compiler/Simple_file_inclusion_pre_processor"
+
+[[task]]
+id = "Compiler-Verifying-syntax"
+title = "Compiler/Verifying syntax"
+url = "https://rosettacode.org/wiki/Compiler/Verifying_syntax"
+
+[[task]]
+id = "Compiler-code-generator"
+title = "Compiler/code generator"
+url = "https://rosettacode.org/wiki/Compiler/code_generator"
+
+[[task]]
+id = "Compiler-lexical-analyzer"
+title = "Compiler/lexical analyzer"
+url = "https://rosettacode.org/wiki/Compiler/lexical_analyzer"
+
+[[task]]
+id = "Compiler-syntax-analyzer"
+title = "Compiler/syntax analyzer"
+url = "https://rosettacode.org/wiki/Compiler/syntax_analyzer"
+
+[[task]]
+id = "Compiler-virtual-machine-interpreter"
+title = "Compiler/virtual machine interpreter"
+url = "https://rosettacode.org/wiki/Compiler/virtual_machine_interpreter"
+
+[[task]]
+id = "Composite-numbers-k-with-no-single-digit-factors-whose-factors-are-all-substrings-of-k"
+title = "Composite numbers k with no single digit factors whose factors are all substrings of k"
+url = "https://rosettacode.org/wiki/Composite_numbers_k_with_no_single_digit_factors_whose_factors_are_all_substrings_of_k"
+
+[[task]]
+id = "Compound-data-type"
+title = "Compound data type"
+url = "https://rosettacode.org/wiki/Compound_data_type"
+
+[[task]]
+id = "Concatenate-two-primes-is-also-prime"
+title = "Concatenate two primes is also prime"
+url = "https://rosettacode.org/wiki/Concatenate_two_primes_is_also_prime"
+
+[[task]]
+id = "Concurrent-computing"
+title = "Concurrent computing"
+url = "https://rosettacode.org/wiki/Concurrent_computing"
+
+[[task]]
+id = "Conditional-structures"
+title = "Conditional structures"
+url = "https://rosettacode.org/wiki/Conditional_structures"
+
+[[task]]
+id = "Conjugate-a-Latin-verb"
+title = "Conjugate a Latin verb"
+url = "https://rosettacode.org/wiki/Conjugate_a_Latin_verb"
+
+[[task]]
+id = "Conjugate-transpose"
+title = "Conjugate transpose"
+url = "https://rosettacode.org/wiki/Conjugate_transpose"
+
+[[task]]
+id = "Consecutive-primes-with-ascending-or-descending-differences"
+title = "Consecutive primes with ascending or descending differences"
+url = "https://rosettacode.org/wiki/Consecutive_primes_with_ascending_or_descending_differences"
+
+[[task]]
+id = "Consistent-overhead-byte-stuffing"
+title = "Consistent overhead byte stuffing"
+url = "https://rosettacode.org/wiki/Consistent_overhead_byte_stuffing"
+
+[[task]]
+id = "Constrained-genericity"
+title = "Constrained genericity"
+url = "https://rosettacode.org/wiki/Constrained_genericity"
+
+[[task]]
+id = "Constrained-random-points-on-a-circle"
+title = "Constrained random points on a circle"
+url = "https://rosettacode.org/wiki/Constrained_random_points_on_a_circle"
+
+[[task]]
+id = "Continued-fraction"
+title = "Continued fraction"
+url = "https://rosettacode.org/wiki/Continued_fraction"
+
+[[task]]
+id = "Continued-fraction-Arithmetic-Construct-from-rational-number"
+title = "Continued fraction/Arithmetic/Construct from rational number"
+url = "https://rosettacode.org/wiki/Continued_fraction/Arithmetic/Construct_from_rational_number"
+
+[[task]]
+id = "Continued-fraction-Arithmetic-G-matrix-ng-continued-fraction-n-"
+title = "Continued fraction/Arithmetic/G(matrix ng, continued fraction n)"
+url = "https://rosettacode.org/wiki/Continued_fraction/Arithmetic/G(matrix_ng,_continued_fraction_n)"
+
+[[task]]
+id = "Continued-fraction-Arithmetic-G-matrix-ng-continued-fraction-n1-continued-fraction-n2-"
+title = "Continued fraction/Arithmetic/G(matrix ng, continued fraction n1, continued fraction n2)"
+url = "https://rosettacode.org/wiki/Continued_fraction/Arithmetic/G(matrix_ng,_continued_fraction_n1,_continued_fraction_n2)"
+
+[[task]]
+id = "Continued-fraction-convergents"
+title = "Continued fraction convergents"
+url = "https://rosettacode.org/wiki/Continued_fraction_convergents"
+
+[[task]]
+id = "Convert-CSV-records-to-TSV"
+title = "Convert CSV records to TSV"
+url = "https://rosettacode.org/wiki/Convert_CSV_records_to_TSV"
+
+[[task]]
+id = "Convert-day-count-to-ordinal-date"
+title = "Convert day count to ordinal date"
+url = "https://rosettacode.org/wiki/Convert_day_count_to_ordinal_date"
+
+[[task]]
+id = "Convert-decimal-number-to-rational"
+title = "Convert decimal number to rational"
+url = "https://rosettacode.org/wiki/Convert_decimal_number_to_rational"
+
+[[task]]
+id = "Convert-seconds-to-compound-duration"
+title = "Convert seconds to compound duration"
+url = "https://rosettacode.org/wiki/Convert_seconds_to_compound_duration"
+
+[[task]]
+id = "Convex-hull"
+title = "Convex hull"
+url = "https://rosettacode.org/wiki/Convex_hull"
+
+[[task]]
+id = "Conways-Game-of-Life"
+title = "Conway's Game of Life"
+url = "https://rosettacode.org/wiki/Conway's_Game_of_Life"
+
+[[task]]
+id = "Coprime-triplets"
+title = "Coprime triplets"
+url = "https://rosettacode.org/wiki/Coprime_triplets"
+
+[[task]]
+id = "Coprimes"
+title = "Coprimes"
+url = "https://rosettacode.org/wiki/Coprimes"
+
+[[task]]
+id = "Copy-a-string"
+title = "Copy a string"
+url = "https://rosettacode.org/wiki/Copy_a_string"
+
+[[task]]
+id = "Copy-stdin-to-stdout"
+title = "Copy stdin to stdout"
+url = "https://rosettacode.org/wiki/Copy_stdin_to_stdout"
+
+[[task]]
+id = "Count-how-many-vowels-and-consonants-occur-in-a-string"
+title = "Count how many vowels and consonants occur in a string"
+url = "https://rosettacode.org/wiki/Count_how_many_vowels_and_consonants_occur_in_a_string"
+
+[[task]]
+id = "Count-in-factors"
+title = "Count in factors"
+url = "https://rosettacode.org/wiki/Count_in_factors"
+
+[[task]]
+id = "Count-in-octal"
+title = "Count in octal"
+url = "https://rosettacode.org/wiki/Count_in_octal"
+
+[[task]]
+id = "Count-occurrences-of-a-substring"
+title = "Count occurrences of a substring"
+url = "https://rosettacode.org/wiki/Count_occurrences_of_a_substring"
+
+[[task]]
+id = "Count-the-coins"
+title = "Count the coins"
+url = "https://rosettacode.org/wiki/Count_the_coins"
+
+[[task]]
+id = "Count-the-coins-0-1"
+title = "Count the coins/0-1"
+url = "https://rosettacode.org/wiki/Count_the_coins/0-1"
+
+[[task]]
+id = "Count-the-occurrence-of-each-digit-in-e"
+title = "Count the occurrence of each digit in e"
+url = "https://rosettacode.org/wiki/Count_the_occurrence_of_each_digit_in_e"
+
+[[task]]
+id = "Countdown"
+title = "Countdown"
+url = "https://rosettacode.org/wiki/Countdown"
+
+[[task]]
+id = "Cousin-primes"
+title = "Cousin primes"
+url = "https://rosettacode.org/wiki/Cousin_primes"
+
+[[task]]
+id = "Cramers-rule"
+title = "Cramer's rule"
+url = "https://rosettacode.org/wiki/Cramer's_rule"
+
+[[task]]
+id = "Create-a-file"
+title = "Create a file"
+url = "https://rosettacode.org/wiki/Create_a_file"
+
+[[task]]
+id = "Create-a-file-on-magnetic-tape"
+title = "Create a file on magnetic tape"
+url = "https://rosettacode.org/wiki/Create_a_file_on_magnetic_tape"
+
+[[task]]
+id = "Create-a-two-dimensional-array-at-runtime"
+title = "Create a two-dimensional array at runtime"
+url = "https://rosettacode.org/wiki/Create_a_two-dimensional_array_at_runtime"
+
+[[task]]
+id = "Create-an-HTML-table"
+title = "Create an HTML table"
+url = "https://rosettacode.org/wiki/Create_an_HTML_table"
+
+[[task]]
+id = "Create-an-executable-for-a-program-in-an-interpreted-language"
+title = "Create an executable for a program in an interpreted language"
+url = "https://rosettacode.org/wiki/Create_an_executable_for_a_program_in_an_interpreted_language"
+
+[[task]]
+id = "Create-an-object-Native-demonstration"
+title = "Create an object/Native demonstration"
+url = "https://rosettacode.org/wiki/Create_an_object/Native_demonstration"
+
+[[task]]
+id = "Create-an-object-at-a-given-address"
+title = "Create an object at a given address"
+url = "https://rosettacode.org/wiki/Create_an_object_at_a_given_address"
+
+[[task]]
+id = "Create-your-own-text-control-codes"
+title = "Create your own text control codes"
+url = "https://rosettacode.org/wiki/Create_your_own_text_control_codes"
+
+[[task]]
+id = "Cross-compilation"
+title = "Cross compilation"
+url = "https://rosettacode.org/wiki/Cross_compilation"
+
+[[task]]
+id = "Cuban-primes"
+title = "Cuban primes"
+url = "https://rosettacode.org/wiki/Cuban_primes"
+
+[[task]]
+id = "Cubic-special-primes"
+title = "Cubic special primes"
+url = "https://rosettacode.org/wiki/Cubic_special_primes"
+
+[[task]]
+id = "Cullen-and-Woodall-numbers"
+title = "Cullen and Woodall numbers"
+url = "https://rosettacode.org/wiki/Cullen_and_Woodall_numbers"
+
+[[task]]
+id = "Cumulative-standard-deviation"
+title = "Cumulative standard deviation"
+url = "https://rosettacode.org/wiki/Cumulative_standard_deviation"
+
+[[task]]
+id = "Currency"
+title = "Currency"
+url = "https://rosettacode.org/wiki/Currency"
+
+[[task]]
+id = "Currying"
+title = "Currying"
+url = "https://rosettacode.org/wiki/Currying"
+
+[[task]]
+id = "Curve-that-touches-three-points"
+title = "Curve that touches three points"
+url = "https://rosettacode.org/wiki/Curve_that_touches_three_points"
+
+[[task]]
+id = "Curzon-numbers"
+title = "Curzon numbers"
+url = "https://rosettacode.org/wiki/Curzon_numbers"
+
+[[task]]
+id = "Cut-a-rectangle"
+title = "Cut a rectangle"
+url = "https://rosettacode.org/wiki/Cut_a_rectangle"
+
+[[task]]
+id = "Cycle-detection"
+title = "Cycle detection"
+url = "https://rosettacode.org/wiki/Cycle_detection"
+
+[[task]]
+id = "Cycles-of-a-permutation"
+title = "Cycles of a permutation"
+url = "https://rosettacode.org/wiki/Cycles_of_a_permutation"
+
+[[task]]
+id = "Cyclops-numbers"
+title = "Cyclops numbers"
+url = "https://rosettacode.org/wiki/Cyclops_numbers"
+
+[[task]]
+id = "Cyclotomic-polynomial"
+title = "Cyclotomic polynomial"
+url = "https://rosettacode.org/wiki/Cyclotomic_polynomial"
+
+[[task]]
+id = "DNS-query"
+title = "DNS query"
+url = "https://rosettacode.org/wiki/DNS_query"
+
+[[task]]
+id = "Damm-algorithm"
+title = "Damm algorithm"
+url = "https://rosettacode.org/wiki/Damm_algorithm"
+
+[[task]]
+id = "Data-Encryption-Standard"
+title = "Data Encryption Standard"
+url = "https://rosettacode.org/wiki/Data_Encryption_Standard"
+
+[[task]]
+id = "Date-format"
+title = "Date format"
+url = "https://rosettacode.org/wiki/Date_format"
+
+[[task]]
+id = "Date-manipulation"
+title = "Date manipulation"
+url = "https://rosettacode.org/wiki/Date_manipulation"
+
+[[task]]
+id = "Dating-agency"
+title = "Dating agency"
+url = "https://rosettacode.org/wiki/Dating_agency"
+
+[[task]]
+id = "Day-of-the-week"
+title = "Day of the week"
+url = "https://rosettacode.org/wiki/Day_of_the_week"
+
+[[task]]
+id = "Day-of-the-week-of-Christmas-and-New-Year"
+title = "Day of the week of Christmas and New Year"
+url = "https://rosettacode.org/wiki/Day_of_the_week_of_Christmas_and_New_Year"
+
+[[task]]
+id = "Days-between-dates"
+title = "Days between dates"
+url = "https://rosettacode.org/wiki/Days_between_dates"
+
+[[task]]
+id = "De-Bruijn-sequences"
+title = "De Bruijn sequences"
+url = "https://rosettacode.org/wiki/De_Bruijn_sequences"
+
+[[task]]
+id = "De-Polignac-numbers"
+title = "De Polignac numbers"
+url = "https://rosettacode.org/wiki/De_Polignac_numbers"
+
+[[task]]
+id = "Deal-cards-for-FreeCell"
+title = "Deal cards for FreeCell"
+url = "https://rosettacode.org/wiki/Deal_cards_for_FreeCell"
+
+[[task]]
+id = "Death-Star"
+title = "Death Star"
+url = "https://rosettacode.org/wiki/Death_Star"
+
+[[task]]
+id = "Deceptive-numbers"
+title = "Deceptive numbers"
+url = "https://rosettacode.org/wiki/Deceptive_numbers"
+
+[[task]]
+id = "Decimal-floating-point-number-to-binary"
+title = "Decimal floating point number to binary"
+url = "https://rosettacode.org/wiki/Decimal_floating_point_number_to_binary"
+
+[[task]]
+id = "Decision-tables"
+title = "Decision tables"
+url = "https://rosettacode.org/wiki/Decision_tables"
+
+[[task]]
+id = "Deconvolution-1D"
+title = "Deconvolution/1D"
+url = "https://rosettacode.org/wiki/Deconvolution/1D"
+
+[[task]]
+id = "Deconvolution-2D+"
+title = "Deconvolution/2D+"
+url = "https://rosettacode.org/wiki/Deconvolution/2D%2B"
+
+[[task]]
+id = "Decorate-sort-undecorate-idiom"
+title = "Decorate-sort-undecorate idiom"
+url = "https://rosettacode.org/wiki/Decorate-sort-undecorate_idiom"
+
+[[task]]
+id = "Decreasing-contiguous-subsequences"
+title = "Decreasing contiguous subsequences"
+url = "https://rosettacode.org/wiki/Decreasing_contiguous_subsequences"
+
+[[task]]
+id = "Deepcopy"
+title = "Deepcopy"
+url = "https://rosettacode.org/wiki/Deepcopy"
+
+[[task]]
+id = "Define-a-primitive-data-type"
+title = "Define a primitive data type"
+url = "https://rosettacode.org/wiki/Define_a_primitive_data_type"
+
+[[task]]
+id = "Delegates"
+title = "Delegates"
+url = "https://rosettacode.org/wiki/Delegates"
+
+[[task]]
+id = "Delete-a-file"
+title = "Delete a file"
+url = "https://rosettacode.org/wiki/Delete_a_file"
+
+[[task]]
+id = "Demings-funnel"
+title = "Deming's funnel"
+url = "https://rosettacode.org/wiki/Deming's_funnel"
+
+[[task]]
+id = "Department-numbers"
+title = "Department numbers"
+url = "https://rosettacode.org/wiki/Department_numbers"
+
+[[task]]
+id = "Descending-primes"
+title = "Descending primes"
+url = "https://rosettacode.org/wiki/Descending_primes"
+
+[[task]]
+id = "Detect-division-by-zero"
+title = "Detect division by zero"
+url = "https://rosettacode.org/wiki/Detect_division_by_zero"
+
+[[task]]
+id = "Determinant-and-permanent"
+title = "Determinant and permanent"
+url = "https://rosettacode.org/wiki/Determinant_and_permanent"
+
+[[task]]
+id = "Determine-if-a-string-has-all-the-same-characters"
+title = "Determine if a string has all the same characters"
+url = "https://rosettacode.org/wiki/Determine_if_a_string_has_all_the_same_characters"
+
+[[task]]
+id = "Determine-if-a-string-has-all-unique-characters"
+title = "Determine if a string has all unique characters"
+url = "https://rosettacode.org/wiki/Determine_if_a_string_has_all_unique_characters"
+
+[[task]]
+id = "Determine-if-a-string-is-collapsible"
+title = "Determine if a string is collapsible"
+url = "https://rosettacode.org/wiki/Determine_if_a_string_is_collapsible"
+
+[[task]]
+id = "Determine-if-a-string-is-numeric"
+title = "Determine if a string is numeric"
+url = "https://rosettacode.org/wiki/Determine_if_a_string_is_numeric"
+
+[[task]]
+id = "Determine-if-a-string-is-squeezable"
+title = "Determine if a string is squeezable"
+url = "https://rosettacode.org/wiki/Determine_if_a_string_is_squeezable"
+
+[[task]]
+id = "Determine-if-only-one-instance-is-running"
+title = "Determine if only one instance is running"
+url = "https://rosettacode.org/wiki/Determine_if_only_one_instance_is_running"
+
+[[task]]
+id = "Determine-if-two-triangles-overlap"
+title = "Determine if two triangles overlap"
+url = "https://rosettacode.org/wiki/Determine_if_two_triangles_overlap"
+
+[[task]]
+id = "Determine-sentence-type"
+title = "Determine sentence type"
+url = "https://rosettacode.org/wiki/Determine_sentence_type"
+
+[[task]]
+id = "Dice-game-probabilities"
+title = "Dice game probabilities"
+url = "https://rosettacode.org/wiki/Dice_game_probabilities"
+
+[[task]]
+id = "Digit-fifth-powers"
+title = "Digit fifth powers"
+url = "https://rosettacode.org/wiki/Digit_fifth_powers"
+
+[[task]]
+id = "Digital-root"
+title = "Digital root"
+url = "https://rosettacode.org/wiki/Digital_root"
+
+[[task]]
+id = "Digital-root-Multiplicative-digital-root"
+title = "Digital root/Multiplicative digital root"
+url = "https://rosettacode.org/wiki/Digital_root/Multiplicative_digital_root"
+
+[[task]]
+id = "Dijkstras-algorithm"
+title = "Dijkstra's algorithm"
+url = "https://rosettacode.org/wiki/Dijkstra's_algorithm"
+
+[[task]]
+id = "Dinesmans-multiple-dwelling-problem"
+title = "Dinesman's multiple-dwelling problem"
+url = "https://rosettacode.org/wiki/Dinesman's_multiple-dwelling_problem"
+
+[[task]]
+id = "Dining-philosophers"
+title = "Dining philosophers"
+url = "https://rosettacode.org/wiki/Dining_philosophers"
+
+[[task]]
+id = "Diophantine-linear-system-solving"
+title = "Diophantine linear system solving"
+url = "https://rosettacode.org/wiki/Diophantine_linear_system_solving"
+
+[[task]]
+id = "Disarium-numbers"
+title = "Disarium numbers"
+url = "https://rosettacode.org/wiki/Disarium_numbers"
+
+[[task]]
+id = "Discordian-date"
+title = "Discordian date"
+url = "https://rosettacode.org/wiki/Discordian_date"
+
+[[task]]
+id = "Discrete-Fourier-transform"
+title = "Discrete Fourier transform"
+url = "https://rosettacode.org/wiki/Discrete_Fourier_transform"
+
+[[task]]
+id = "Display-a-linear-combination"
+title = "Display a linear combination"
+url = "https://rosettacode.org/wiki/Display_a_linear_combination"
+
+[[task]]
+id = "Display-an-outline-as-a-nested-table"
+title = "Display an outline as a nested table"
+url = "https://rosettacode.org/wiki/Display_an_outline_as_a_nested_table"
+
+[[task]]
+id = "Distance-and-Bearing"
+title = "Distance and Bearing"
+url = "https://rosettacode.org/wiki/Distance_and_Bearing"
+
+[[task]]
+id = "Distinct-palindromes-within-decimal-numbers"
+title = "Distinct palindromes within decimal numbers"
+url = "https://rosettacode.org/wiki/Distinct_palindromes_within_decimal_numbers"
+
+[[task]]
+id = "Distinct-power-numbers"
+title = "Distinct power numbers"
+url = "https://rosettacode.org/wiki/Distinct_power_numbers"
+
+[[task]]
+id = "Distributed-programming"
+title = "Distributed programming"
+url = "https://rosettacode.org/wiki/Distributed_programming"
+
+[[task]]
+id = "Distribution-of-0-digits-in-factorial-series"
+title = "Distribution of 0 digits in factorial series"
+url = "https://rosettacode.org/wiki/Distribution_of_0_digits_in_factorial_series"
+
+[[task]]
+id = "Diversity-prediction-theorem"
+title = "Diversity prediction theorem"
+url = "https://rosettacode.org/wiki/Diversity_prediction_theorem"
+
+[[task]]
+id = "Divide-a-rectangle-into-a-number-of-unequal-triangles"
+title = "Divide a rectangle into a number of unequal triangles"
+url = "https://rosettacode.org/wiki/Divide_a_rectangle_into_a_number_of_unequal_triangles"
+
+[[task]]
+id = "Dividuus-numbers"
+title = "Dividuus numbers"
+url = "https://rosettacode.org/wiki/Dividuus_numbers"
+
+[[task]]
+id = "Documentation"
+title = "Documentation"
+url = "https://rosettacode.org/wiki/Documentation"
+
+[[task]]
+id = "Dominoes"
+title = "Dominoes"
+url = "https://rosettacode.org/wiki/Dominoes"
+
+[[task]]
+id = "Doomsday-rule"
+title = "Doomsday rule"
+url = "https://rosettacode.org/wiki/Doomsday_rule"
+
+[[task]]
+id = "Dot-product"
+title = "Dot product"
+url = "https://rosettacode.org/wiki/Dot_product"
+
+[[task]]
+id = "Double-twin-primes"
+title = "Double twin primes"
+url = "https://rosettacode.org/wiki/Double_twin_primes"
+
+[[task]]
+id = "Doubly-linked-list-Definition"
+title = "Doubly-linked list/Definition"
+url = "https://rosettacode.org/wiki/Doubly-linked_list/Definition"
+
+[[task]]
+id = "Doubly-linked-list-Element-definition"
+title = "Doubly-linked list/Element definition"
+url = "https://rosettacode.org/wiki/Doubly-linked_list/Element_definition"
+
+[[task]]
+id = "Doubly-linked-list-Element-insertion"
+title = "Doubly-linked list/Element insertion"
+url = "https://rosettacode.org/wiki/Doubly-linked_list/Element_insertion"
+
+[[task]]
+id = "Doubly-linked-list-Element-removal"
+title = "Doubly-linked list/Element removal"
+url = "https://rosettacode.org/wiki/Doubly-linked_list/Element_removal"
+
+[[task]]
+id = "Doubly-linked-list-Traversal"
+title = "Doubly-linked list/Traversal"
+url = "https://rosettacode.org/wiki/Doubly-linked_list/Traversal"
+
+[[task]]
+id = "Dragon-curve"
+title = "Dragon curve"
+url = "https://rosettacode.org/wiki/Dragon_curve"
+
+[[task]]
+id = "Draw-a-clock"
+title = "Draw a clock"
+url = "https://rosettacode.org/wiki/Draw_a_clock"
+
+[[task]]
+id = "Draw-a-cuboid"
+title = "Draw a cuboid"
+url = "https://rosettacode.org/wiki/Draw_a_cuboid"
+
+[[task]]
+id = "Draw-a-diamond"
+title = "Draw a diamond"
+url = "https://rosettacode.org/wiki/Draw_a_diamond"
+
+[[task]]
+id = "Draw-a-pixel"
+title = "Draw a pixel"
+url = "https://rosettacode.org/wiki/Draw_a_pixel"
+
+[[task]]
+id = "Draw-a-rotating-cube"
+title = "Draw a rotating cube"
+url = "https://rosettacode.org/wiki/Draw_a_rotating_cube"
+
+[[task]]
+id = "Draw-a-sphere"
+title = "Draw a sphere"
+url = "https://rosettacode.org/wiki/Draw_a_sphere"
+
+[[task]]
+id = "Draw-a-torus"
+title = "Draw a torus"
+url = "https://rosettacode.org/wiki/Draw_a_torus"
+
+[[task]]
+id = "Draw-pixel-2"
+title = "Draw pixel 2"
+url = "https://rosettacode.org/wiki/Draw_pixel_2"
+
+[[task]]
+id = "Duffinian-numbers"
+title = "Duffinian numbers"
+url = "https://rosettacode.org/wiki/Duffinian_numbers"
+
+[[task]]
+id = "Dutch-national-flag-problem"
+title = "Dutch national flag problem"
+url = "https://rosettacode.org/wiki/Dutch_national_flag_problem"
+
+[[task]]
+id = "Dynamic-variable-names"
+title = "Dynamic variable names"
+url = "https://rosettacode.org/wiki/Dynamic_variable_names"
+
+[[task]]
+id = "EKG-sequence-convergence"
+title = "EKG sequence convergence"
+url = "https://rosettacode.org/wiki/EKG_sequence_convergence"
+
+[[task]]
+id = "Earliest-difference-between-prime-gaps"
+title = "Earliest difference between prime gaps"
+url = "https://rosettacode.org/wiki/Earliest_difference_between_prime_gaps"
+
+[[task]]
+id = "Eban-numbers"
+title = "Eban numbers"
+url = "https://rosettacode.org/wiki/Eban_numbers"
+
+[[task]]
+id = "Echo-server"
+title = "Echo server"
+url = "https://rosettacode.org/wiki/Echo_server"
+
+[[task]]
+id = "Eertree"
+title = "Eertree"
+url = "https://rosettacode.org/wiki/Eertree"
+
+[[task]]
+id = "Egyptian-division"
+title = "Egyptian division"
+url = "https://rosettacode.org/wiki/Egyptian_division"
+
+[[task]]
+id = "Eisenstein-primes"
+title = "Eisenstein primes"
+url = "https://rosettacode.org/wiki/Eisenstein_primes"
+
+[[task]]
+id = "Element-wise-operations"
+title = "Element-wise operations"
+url = "https://rosettacode.org/wiki/Element-wise_operations"
+
+[[task]]
+id = "Elementary-cellular-automaton"
+title = "Elementary cellular automaton"
+url = "https://rosettacode.org/wiki/Elementary_cellular_automaton"
+
+[[task]]
+id = "Elementary-cellular-automaton-Infinite-length"
+title = "Elementary cellular automaton/Infinite length"
+url = "https://rosettacode.org/wiki/Elementary_cellular_automaton/Infinite_length"
+
+[[task]]
+id = "Elementary-cellular-automaton-Random-number-generator"
+title = "Elementary cellular automaton/Random number generator"
+url = "https://rosettacode.org/wiki/Elementary_cellular_automaton/Random_number_generator"
+
+[[task]]
+id = "Elevator-simulation"
+title = "Elevator simulation"
+url = "https://rosettacode.org/wiki/Elevator_simulation"
+
+[[task]]
+id = "Elliptic-Curve-Digital-Signature-Algorithm"
+title = "Elliptic Curve Digital Signature Algorithm"
+url = "https://rosettacode.org/wiki/Elliptic_Curve_Digital_Signature_Algorithm"
+
+[[task]]
+id = "Elliptic-curve-arithmetic"
+title = "Elliptic curve arithmetic"
+url = "https://rosettacode.org/wiki/Elliptic_curve_arithmetic"
+
+[[task]]
+id = "Emirp-primes"
+title = "Emirp primes"
+url = "https://rosettacode.org/wiki/Emirp_primes"
+
+[[task]]
+id = "Empty-directory"
+title = "Empty directory"
+url = "https://rosettacode.org/wiki/Empty_directory"
+
+[[task]]
+id = "Empty-program"
+title = "Empty program"
+url = "https://rosettacode.org/wiki/Empty_program"
+
+[[task]]
+id = "Empty-string"
+title = "Empty string"
+url = "https://rosettacode.org/wiki/Empty_string"
+
+[[task]]
+id = "Endless-maze"
+title = "Endless maze"
+url = "https://rosettacode.org/wiki/Endless_maze"
+
+[[task]]
+id = "Enforced-immutability"
+title = "Enforced immutability"
+url = "https://rosettacode.org/wiki/Enforced_immutability"
+
+[[task]]
+id = "Engel-expansion"
+title = "Engel expansion"
+url = "https://rosettacode.org/wiki/Engel_expansion"
+
+[[task]]
+id = "English-cardinal-anagrams"
+title = "English cardinal anagrams"
+url = "https://rosettacode.org/wiki/English_cardinal_anagrams"
+
+[[task]]
+id = "Entropy"
+title = "Entropy"
+url = "https://rosettacode.org/wiki/Entropy"
+
+[[task]]
+id = "Entropy-Narcissist"
+title = "Entropy/Narcissist"
+url = "https://rosettacode.org/wiki/Entropy/Narcissist"
+
+[[task]]
+id = "Enumerations"
+title = "Enumerations"
+url = "https://rosettacode.org/wiki/Enumerations"
+
+[[task]]
+id = "Environment-variables"
+title = "Environment variables"
+url = "https://rosettacode.org/wiki/Environment_variables"
+
+[[task]]
+id = "Equal-prime-and-composite-sums"
+title = "Equal prime and composite sums"
+url = "https://rosettacode.org/wiki/Equal_prime_and_composite_sums"
+
+[[task]]
+id = "Equilibrium-index"
+title = "Equilibrium index"
+url = "https://rosettacode.org/wiki/Equilibrium_index"
+
+[[task]]
+id = "Erd-s-Nicolas-numbers"
+title = "Erdős-Nicolas numbers"
+url = "https://rosettacode.org/wiki/Erd%C5%91s-Nicolas_numbers"
+
+[[task]]
+id = "Erd-s-Selfridge-categorization-of-primes"
+title = "Erdös-Selfridge categorization of primes"
+url = "https://rosettacode.org/wiki/Erd%C3%B6s-Selfridge_categorization_of_primes"
+
+[[task]]
+id = "Erd-s-Woods-numbers"
+title = "Erdős–Woods numbers"
+url = "https://rosettacode.org/wiki/Erd%C5%91s%E2%80%93Woods_numbers"
+
+[[task]]
+id = "Erd-s-primes"
+title = "Erdős-primes"
+url = "https://rosettacode.org/wiki/Erd%C5%91s-primes"
+
+[[task]]
+id = "Esthetic-numbers"
+title = "Esthetic numbers"
+url = "https://rosettacode.org/wiki/Esthetic_numbers"
+
+[[task]]
+id = "Ethiopian-multiplication"
+title = "Ethiopian multiplication"
+url = "https://rosettacode.org/wiki/Ethiopian_multiplication"
+
+[[task]]
+id = "Euclid-Mullin-sequence"
+title = "Euclid-Mullin sequence"
+url = "https://rosettacode.org/wiki/Euclid-Mullin_sequence"
+
+[[task]]
+id = "Euclidean-rhythm"
+title = "Euclidean rhythm"
+url = "https://rosettacode.org/wiki/Euclidean_rhythm"
+
+[[task]]
+id = "Euler-method"
+title = "Euler method"
+url = "https://rosettacode.org/wiki/Euler_method"
+
+[[task]]
+id = "Eulers-constant-0.5772..."
+title = "Euler's constant 0.5772..."
+url = "https://rosettacode.org/wiki/Euler's_constant_0.5772..."
+
+[[task]]
+id = "Eulers-identity"
+title = "Euler's identity"
+url = "https://rosettacode.org/wiki/Euler's_identity"
+
+[[task]]
+id = "Eulers-sum-of-powers-conjecture"
+title = "Euler's sum of powers conjecture"
+url = "https://rosettacode.org/wiki/Euler's_sum_of_powers_conjecture"
+
+[[task]]
+id = "Evaluate-binomial-coefficients"
+title = "Evaluate binomial coefficients"
+url = "https://rosettacode.org/wiki/Evaluate_binomial_coefficients"
+
+[[task]]
+id = "Even-numbers-which-cannot-be-expressed-as-the-sum-of-two-twin-primes"
+title = "Even numbers which cannot be expressed as the sum of two twin primes"
+url = "https://rosettacode.org/wiki/Even_numbers_which_cannot_be_expressed_as_the_sum_of_two_twin_primes"
+
+[[task]]
+id = "Even-or-odd"
+title = "Even or odd"
+url = "https://rosettacode.org/wiki/Even_or_odd"
+
+[[task]]
+id = "Events"
+title = "Events"
+url = "https://rosettacode.org/wiki/Events"
+
+[[task]]
+id = "Evolutionary-algorithm"
+title = "Evolutionary algorithm"
+url = "https://rosettacode.org/wiki/Evolutionary_algorithm"
+
+[[task]]
+id = "Exactly-three-adjacent-3-in-lists"
+title = "Exactly three adjacent 3 in lists"
+url = "https://rosettacode.org/wiki/Exactly_three_adjacent_3_in_lists"
+
+[[task]]
+id = "Exceptions"
+title = "Exceptions"
+url = "https://rosettacode.org/wiki/Exceptions"
+
+[[task]]
+id = "Exceptions-Catch-an-exception-thrown-in-a-nested-call"
+title = "Exceptions/Catch an exception thrown in a nested call"
+url = "https://rosettacode.org/wiki/Exceptions/Catch_an_exception_thrown_in_a_nested_call"
+
+[[task]]
+id = "Executable-library"
+title = "Executable library"
+url = "https://rosettacode.org/wiki/Executable_library"
+
+[[task]]
+id = "Execute-Brain-"
+title = "Execute Brain****"
+url = "https://rosettacode.org/wiki/Execute_Brain****"
+
+[[task]]
+id = "Execute-Computer-Zero"
+title = "Execute Computer/Zero"
+url = "https://rosettacode.org/wiki/Execute_Computer/Zero"
+
+[[task]]
+id = "Execute-CopyPasta-Language"
+title = "Execute CopyPasta Language"
+url = "https://rosettacode.org/wiki/Execute_CopyPasta_Language"
+
+[[task]]
+id = "Execute-HQ9+"
+title = "Execute HQ9+"
+url = "https://rosettacode.org/wiki/Execute_HQ9%2B"
+
+[[task]]
+id = "Execute-SNUSP"
+title = "Execute SNUSP"
+url = "https://rosettacode.org/wiki/Execute_SNUSP"
+
+[[task]]
+id = "Execute-a-Markov-algorithm"
+title = "Execute a Markov algorithm"
+url = "https://rosettacode.org/wiki/Execute_a_Markov_algorithm"
+
+[[task]]
+id = "Execute-a-system-command"
+title = "Execute a system command"
+url = "https://rosettacode.org/wiki/Execute_a_system_command"
+
+[[task]]
+id = "Experimental-Verification-of-the-NKT-Law:-Interpolating-the-Masses-of-8-Planets-Using-NASA-Data-as-of-30-31-12-2024"
+title = "Experimental Verification of the NKT Law: Interpolating the Masses of 8 Planets Using NASA Data as of 30–31/12/2024"
+url = "https://rosettacode.org/wiki/Experimental_Verification_of_the_NKT_Law:_Interpolating_the_Masses_of_8_Planets_Using_NASA_Data_as_of_30%E2%80%9331/12/2024"
+
+[[task]]
+id = "Experimental-Verification-of-the-NKTg-Law-Using-NASA-Mercury-Data-in-2025"
+title = "Experimental Verification of the NKTg Law Using NASA Mercury Data in 2025"
+url = "https://rosettacode.org/wiki/Experimental_Verification_of_the_NKTg_Law_Using_NASA_Mercury_Data_in_2025"
+
+[[task]]
+id = "Experimental-Verification-of-the-NKTg-Law-Using-NASA-Neptune-Data-2023-2024-"
+title = "Experimental Verification of the NKTg Law Using NASA Neptune Data (2023–2024)"
+url = "https://rosettacode.org/wiki/Experimental_Verification_of_the_NKTg_Law_Using_NASA_Neptune_Data_(2023%E2%80%932024)"
+
+[[task]]
+id = "Experimental-Verification-of-the-NKTg-Law-in-Earth-Orbit-Based-on-NASA-s-2025-Earth-Dataset"
+title = "Experimental Verification of the NKTg Law in Earth Orbit Based on NASA’s 2025 Earth Dataset"
+url = "https://rosettacode.org/wiki/Experimental_Verification_of_the_NKTg_Law_in_Earth_Orbit_Based_on_NASA%E2%80%99s_2025_Earth_Dataset"
+
+[[task]]
+id = "Exponential-digital-sums"
+title = "Exponential digital sums"
+url = "https://rosettacode.org/wiki/Exponential_digital_sums"
+
+[[task]]
+id = "Exponentiation-operator"
+title = "Exponentiation operator"
+url = "https://rosettacode.org/wiki/Exponentiation_operator"
+
+[[task]]
+id = "Exponentiation-order"
+title = "Exponentiation order"
+url = "https://rosettacode.org/wiki/Exponentiation_order"
+
+[[task]]
+id = "Exponentiation-with-infix-operators-in-or-operating-on-the-base"
+title = "Exponentiation with infix operators in (or operating on) the base"
+url = "https://rosettacode.org/wiki/Exponentiation_with_infix_operators_in_(or_operating_on)_the_base"
+
+[[task]]
+id = "Extend-your-language"
+title = "Extend your language"
+url = "https://rosettacode.org/wiki/Extend_your_language"
+
+[[task]]
+id = "Extended-Straddling-Checkerboard"
+title = "Extended Straddling Checkerboard"
+url = "https://rosettacode.org/wiki/Extended_Straddling_Checkerboard"
+
+[[task]]
+id = "Extensible-prime-generator"
+title = "Extensible prime generator"
+url = "https://rosettacode.org/wiki/Extensible_prime_generator"
+
+[[task]]
+id = "External-sort"
+title = "External sort"
+url = "https://rosettacode.org/wiki/External_sort"
+
+[[task]]
+id = "Extra-primes"
+title = "Extra primes"
+url = "https://rosettacode.org/wiki/Extra_primes"
+
+[[task]]
+id = "Extract-file-extension"
+title = "Extract file extension"
+url = "https://rosettacode.org/wiki/Extract_file_extension"
+
+[[task]]
+id = "Extreme-floating-point-values"
+title = "Extreme floating point values"
+url = "https://rosettacode.org/wiki/Extreme_floating_point_values"
+
+[[task]]
+id = "Extreme-primes"
+title = "Extreme primes"
+url = "https://rosettacode.org/wiki/Extreme_primes"

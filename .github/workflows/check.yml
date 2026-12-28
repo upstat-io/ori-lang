@@ -1,0 +1,53 @@
+name: Check
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+# Of several changes to the same branch, only the last one counts.
+concurrency:
+  group: check-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  # Nothing is built twice here, so nothing has to be kept for that.
+  CARGO_INCREMENTAL: "0"
+
+jobs:
+  test:
+    name: Build and test
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Get Rust
+        run: rustup toolchain install
+      - name: Get the linker that rustc needs for some options
+        run: |
+          sudo apt-get update
+          sudo apt-get install --yes --no-install-recommends lld
+      - name: Get Lean, which checks what is proven about the compiler
+        run: |
+          curl --proto =https --tlsv1.2 -fsSLO https://github.com/leanprover/elan/releases/download/v4.5.0/elan-x86_64-unknown-linux-gnu.tar.gz
+          echo "797beeb1244d07a6887942f85b32b5c03339c5a69adbb24ffa6ca747eb6bd5e4  elan-x86_64-unknown-linux-gnu.tar.gz" | sha256sum --check
+          tar -xzf elan-x86_64-unknown-linux-gnu.tar.gz
+          ./elan-init -y --default-toolchain none
+          rm elan-init elan-x86_64-unknown-linux-gnu.tar.gz
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Test the compiler
+        run: cargo test --locked
+        working-directory: compiler
+      - name: Compile and run the examples
+        run: cargo test --locked
+        working-directory: examples
+        env:
+          ORI: ${{ github.workspace }}/compiler/target/debug/ori
+      - name: Test what makes a release
+        run: cargo test --locked
+        working-directory: release

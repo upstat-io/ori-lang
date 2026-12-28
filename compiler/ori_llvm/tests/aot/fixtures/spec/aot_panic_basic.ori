@@ -1,4 +1,0 @@
-@main () -> int = {
-    let x = 42;
-    if x == 42 then 0 else panic(message: "unreachable")
-}

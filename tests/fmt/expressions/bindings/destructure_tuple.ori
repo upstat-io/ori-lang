@@ -1,7 +1,0 @@
-// Tuple destructuring
-// Spec: 06-expressions.md § Pattern Matching
-
-@swap (pair: (int, int)) -> (int, int) = {
-    let (a, b) = pair;
-    (b, a)
-}

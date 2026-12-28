@@ -1,7 +1,0 @@
-// Spec: 14-capabilities.md § Async Capability
-//
-// NOTE: Ori does not have async/await syntax.
-// Concurrency is handled through the `parallel` pattern.
-// See tests/spec/patterns/concurrency.ori for parallel pattern tests.
-//
-// This file is intentionally empty - async is not a language feature.

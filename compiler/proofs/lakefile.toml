@@ -1,0 +1,21 @@
+name = "ori_proofs"
+# All files. The programs below are built once somebody asks for them. Here only their modules are checked.
+defaultTargets = ["Ori", "Answers", "tests.lean.Listed"]
+
+# The definitions and theorems. Every file counts, whether another one imports it or not.
+[[lean_lib]]
+name = "Ori"
+globs = ["Ori.*"]
+
+# Says what the definitions give, so that a test can compare them with the Rust code.
+[[lean_exe]]
+name = "answers"
+root = "Answers"
+# Without this, all of Lean would be copied into each of them.
+moreLinkArgs = ["-lleanshared"]
+
+# Says what everything here comes down to, for the tests that look at that.
+[[lean_exe]]
+name = "listed"
+root = "tests.lean.Listed"
+moreLinkArgs = ["-lleanshared"]

@@ -1,9 +1,0 @@
-@main () -> int = {
-    let total = 0;
-    for i in 0..3 do {
-        for j in 0..3 do {
-            total = total + 1;
-        };
-    };
-    if total == 9 then 0 else 1
-}

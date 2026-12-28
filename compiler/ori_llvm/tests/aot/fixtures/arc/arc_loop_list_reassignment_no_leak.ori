@@ -1,7 +1,0 @@
-@main () -> int = {
-    let xs: [int] = [];
-    for i in 0..30 do {
-        xs = xs.push(i)
-    };
-    if xs.len() == 30 then 0 else 1
-}

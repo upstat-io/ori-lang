@@ -1,6 +1,0 @@
-@main () -> int = {
-    let a = 17 % -5;
-    let b = 10 % -3;
-    // 17 % -5 = 2, 10 % -3 = 1 (remainder follows dividend sign)
-    if a == 2 && b == 1 then 0 else 1
-}

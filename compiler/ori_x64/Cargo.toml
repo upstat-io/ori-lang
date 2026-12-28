@@ -1,0 +1,19 @@
+[package]
+name = "ori_x64"
+description = "From graphs to x86-64 machine code"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+ori_eval = { path = "../ori_eval" }
+ori_graph = { path = "../ori_graph" }
+
+[dev-dependencies]
+iced-x86 = { version = "1.21", default-features = false, features = ["std", "decoder", "intel"] }
+ori_link = { path = "../ori_link" }
+ori_passes = { path = "../ori_passes" }
+ori_samples = { path = "../ori_samples" }

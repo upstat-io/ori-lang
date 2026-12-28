@@ -1,0 +1,379 @@
+# Every figure that is measured. Its id says what is done and, after the last dot, what is taken of it:
+#
+#   compile.clean      a build into an empty folder, without a cache
+#   compile.again      the same build once more, with everything the first one left behind
+#   compile.changed    the build after one number in one function has changed
+#   compile.start      starting the compiler, with nothing to build
+#   compile.kept       what a build leaves behind
+#   program            the finished program as a file
+#   run                running it
+#
+# Of whatever runs as a process, any of these can be taken: clock, processor, memory, and each event that the processor
+# counts, such as instructions, cycles, branches, branch-misses, cache-references and cache-misses. A clean build and one
+# after a change have `threads` as well.
+#
+# `exact` marks what comes out the same each time, or nearly so. Only these figures are compared across runs.
+#
+# `counts_from` is the least that a program has to come to with every build of ori, so that it counts in the figure for all
+# programs together. Below that, the figure says something about the system and next to nothing about the program.
+
+[[metric]]
+id = "compile.clean.clock"
+title = "Clean build: wall-clock time"
+group = "compiling"
+unit = "ms"
+better = "lower"
+exact = false
+how = "From the start of the compiler to its end, including linking. The output folder is emptied first, nothing is cached, and the compiler is called directly, without Cargo."
+
+[[metric]]
+id = "compile.clean.processor"
+title = "Clean build: CPU time"
+group = "compiling"
+unit = "ms"
+better = "lower"
+exact = false
+how = "The time that all cores together spent on the compiler and the linker, including the time spent in the kernel."
+
+[[metric]]
+id = "compile.clean.instructions"
+title = "Clean build: instructions"
+group = "compiling"
+unit = "instructions"
+better = "lower"
+exact = true
+how = "Instructions of the compiler and the linker outside of the system's kernel, counted by the processor."
+
+[[metric]]
+id = "compile.clean.lines-per-second"
+title = "Clean build: lines per second"
+group = "compiling"
+unit = "lines/s"
+better = "higher"
+exact = false
+how = "All lines of the program's own source, divided by the wall-clock time of a clean build."
+
+[[metric]]
+id = "compile.again.clock"
+title = "Second build without a change: wall-clock time"
+group = "compiling"
+unit = "ms"
+better = "lower"
+exact = false
+how = "The same build again, with the output and the cache of the one before still there. The compiler is called directly. Cargo would see that nothing changed and not call it at all. A compiler that stays is asked for it right after its first build, so whatever it gets ready for later builds counts here."
+
+[[metric]]
+id = "compile.again.processor"
+title = "Second build without a change: CPU time"
+group = "compiling"
+unit = "ms"
+better = "lower"
+exact = false
+how = "The time that all cores together spent on it."
+
+[[metric]]
+id = "compile.again.instructions"
+title = "Second build without a change: instructions"
+group = "compiling"
+unit = "instructions"
+better = "lower"
+exact = true
+how = "Instructions of the compiler and the linker outside of the system's kernel, counted by the processor."
+
+[[metric]]
+id = "compile.changed.clock"
+title = "Build after a change to one function: wall-clock time"
+group = "compiling"
+unit = "ms"
+better = "lower"
+exact = false
+how = "One constant in one function has changed since the last build, whose output and cache are still there. rustc keeps its cache with `-C incremental`."
+
+[[metric]]
+id = "compile.changed.processor"
+title = "Build after a change to one function: CPU time"
+group = "compiling"
+unit = "ms"
+better = "lower"
+exact = false
+how = "The time that all cores together spent on it."
+
+[[metric]]
+id = "compile.changed.instructions"
+title = "Build after a change to one function: instructions"
+group = "compiling"
+unit = "instructions"
+better = "lower"
+exact = true
+how = "Instructions of the compiler and the linker outside of the system's kernel, counted by the processor."
+
+[[metric]]
+id = "compile.start.clock"
+title = "Starting the compiler: wall-clock time"
+group = "compiling"
+unit = "ms"
+better = "lower"
+exact = false
+how = "The compiler starts, prints its version and exits. This is the same for every program, and part of every build."
+
+[[metric]]
+id = "compile.start.processor"
+title = "Starting the compiler: CPU time"
+group = "compiling"
+unit = "ms"
+better = "lower"
+exact = false
+how = "The time that all cores together spent on it, including the time spent in the kernel."
+
+[[metric]]
+id = "compile.start.instructions"
+title = "Starting the compiler: instructions"
+group = "compiling"
+unit = "instructions"
+better = "lower"
+exact = true
+how = "Instructions of the compiler outside of the system's kernel, counted by the processor. The system's part of the work, such as loading the file, is not among them."
+
+[[metric]]
+id = "compile.clean.memory"
+title = "Clean build: peak memory"
+group = "resources"
+unit = "bytes"
+better = "lower"
+exact = false
+how = "The most memory that the compiler or the linker held at any one time, whichever of the two held more."
+
+[[metric]]
+id = "compile.again.memory"
+title = "Second build without a change: peak memory"
+group = "resources"
+unit = "bytes"
+better = "lower"
+exact = false
+how = "The most memory that the compiler or the linker held at any one time, whichever of the two held more. For a compiler that stays, only its own process counts, with all that it still holds from before."
+
+[[metric]]
+id = "compile.changed.memory"
+title = "Build after a change to one function: peak memory"
+group = "resources"
+unit = "bytes"
+better = "lower"
+exact = false
+how = "The most memory that the compiler or the linker held at any one time, whichever of the two held more. For a compiler that stays, only its own process counts, with all that it still holds from before."
+
+[[metric]]
+id = "compile.clean.threads"
+title = "Clean build: most threads at once"
+group = "resources"
+unit = "threads"
+better = "lower"
+exact = false
+how = "The most threads that the compiler's own process had at any one time, counting its first one and those that only waited. The system records when each one begins and ends, in the builds that give the steps."
+
+[[metric]]
+id = "compile.changed.threads"
+title = "Build after a change to one function: most threads at once"
+group = "resources"
+unit = "threads"
+better = "lower"
+exact = false
+how = "The most threads that the compiler's own process had at any one time, counting its first one and those that only waited. The system records when each one begins and ends, in the builds that give the steps."
+
+[[metric]]
+id = "compile.kept.cache"
+title = "Size of the cache"
+group = "resources"
+unit = "bytes"
+better = "lower"
+exact = true
+how = "Everything in the cache folder after the first build that fills it."
+
+[[metric]]
+id = "compile.kept.files"
+title = "Size of all files written"
+group = "resources"
+unit = "bytes"
+better = "lower"
+exact = true
+how = "Everything that a clean build leaves in its output folder."
+
+[[metric]]
+id = "program.size"
+title = "Size of the program"
+group = "program"
+unit = "bytes"
+better = "lower"
+exact = true
+how = "The size of the finished file."
+
+[[metric]]
+id = "program.code"
+title = "Size of its code"
+group = "program"
+unit = "bytes"
+better = "lower"
+exact = true
+how = "All sections of the file that hold machine code, also that of the standard library."
+
+[[metric]]
+id = "program.data"
+title = "Size of its data"
+group = "program"
+unit = "bytes"
+better = "lower"
+exact = true
+how = "All other sections of the file that are loaded when it runs."
+
+[[metric]]
+id = "program.debug"
+title = "Size of its debug information"
+group = "program"
+unit = "bytes"
+better = "lower"
+exact = true
+how = "All sections of the file that only a debugger reads."
+
+[[metric]]
+id = "program.same"
+title = "Same bytes when built twice"
+group = "program"
+unit = "yes or no"
+better = "higher"
+exact = true
+how = "1 if all clean builds of this run gave exactly the same file, and 0 if not."
+
+[[metric]]
+id = "run.clock"
+title = "Running the program: wall-clock time"
+group = "running"
+unit = "ms"
+better = "lower"
+exact = false
+how = "From the start of the program to its end, in a sandbox."
+counts_from = 1.0
+
+[[metric]]
+id = "run.processor"
+title = "Running the program: CPU time"
+group = "running"
+unit = "ms"
+better = "lower"
+exact = false
+how = "The time that all cores together spent on it, including the time spent in the kernel."
+
+[[metric]]
+id = "run.instructions"
+title = "Running the program: instructions"
+group = "running"
+unit = "instructions"
+better = "lower"
+exact = true
+how = "Its instructions outside of the system's kernel, counted by the processor."
+
+[[metric]]
+id = "run.cycles"
+title = "Running the program: cycles"
+group = "running"
+unit = "cycles"
+better = "lower"
+exact = false
+how = "Clock cycles of the processor outside of the system's kernel."
+
+[[metric]]
+id = "run.branch-misses"
+title = "Running the program: missed branches"
+group = "running"
+unit = "branches"
+better = "lower"
+exact = false
+how = "Branches that the processor guessed wrong, outside of the system's kernel."
+
+[[metric]]
+id = "run.cache-misses"
+title = "Running the program: cache misses"
+group = "running"
+unit = "accesses"
+better = "lower"
+exact = false
+how = "Memory accesses that the cache could not answer, as the processor defines and counts them, outside of the system's kernel."
+
+[[metric]]
+id = "run.memory"
+title = "Running the program: peak memory"
+group = "running"
+unit = "bytes"
+better = "lower"
+exact = false
+how = "The most memory that the program's own process held at once, taken as it ends."
+
+[[metric]]
+id = "run.start"
+title = "Running the program: time to start"
+group = "running"
+unit = "ms"
+better = "lower"
+exact = false
+how = "From the moment the system has loaded the file until the program's main function begins."
+
+# The steps of a build, as both compilers report them with -Z time-passes. They are taken from builds of their own,
+# since reporting costs time as well. A step is the sum of the passes it names, and a build has each of these only once.
+# The one without passes is what is left of the clock of the builds that report nothing, so that all steps that are shown
+# add up to the time that is shown for the whole. Lowering the syntax tree belongs there: ori reports it as `lower_crate`, but
+# rustc only the end of it, `drop_ast`, once for every function. A step that rustc takes and ori does not has to be named in
+# the note of ori's build by the title it has here.
+#
+# An ori that stays has passes of its own for a function that was changed.
+
+[[step]]
+id = "reading"
+title = "reading the source"
+passes = ["parse_crate", "find_change"]
+
+[[step]]
+id = "macros-and-names"
+title = "macros and names"
+passes = ["crate_injection", "macro_expand_crate", "AST_validation", "resolve_crate", "take_in"]
+note = "The first five runs have no figure for this, because they also counted how long all threads together took to drop the syntax tree."
+
+[[step]]
+id = "types"
+title = "checking types"
+passes = ["type_check_crate", "check_version"]
+
+[[step]]
+id = "borrows"
+title = "borrow checking"
+passes = ["MIR_borrow_checking"]
+
+[[step]]
+id = "checks"
+title = "other checks and lints"
+passes = ["misc_checking_1", "misc_checking_2", "misc_checking_3", "follow_uses", "lint_version"]
+
+# rustc has a pass for its way to LLVM's form, beside which LLVM works, and one that waits for the end of LLVM. ori takes one
+# function after another from the checked source to its machine code without a stop.
+[[step]]
+id = "machine-code"
+title = "from checked source to machine code"
+passes = ["codegen_crate", "finish_ongoing_codegen", "compile_functions", "compile_version"]
+note = "The first five runs have this in two steps."
+
+[[step]]
+id = "linking"
+title = "linking"
+passes = ["link"]
+
+[[step]]
+id = "everything-else"
+title = "everything else"
+passes = []
+note = "The first five runs have no figure for this, because they took it from a build that naming its passes had made slower."
+
+# What goes on beside the steps, on other threads. It has a time of its own, which is no part of their sum, and that is why
+# its id begins in another way: `compile.clean-beside` and `compile.changed-beside`.
+
+[[beside]]
+id = "llvm"
+title = "LLVM, alongside the steps"
+passes = ["LLVM_passes"]
+note = "This is wall-clock time, from the start of LLVM's first piece of work to the end of its last one. LLVM works on threads of its own while the steps go on, so this is no part of their sum. rustc calls Cranelift's work the same, so for a build with Cranelift this is Cranelift's time."

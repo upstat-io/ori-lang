@@ -1,0 +1,13 @@
+[package]
+name = "ori_samples"
+description = "Random programs for the compiler's own tests"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false
+
+[lints]
+workspace = true
+
+[dependencies]
+ori_graph = { path = "../ori_graph" }

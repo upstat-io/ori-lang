@@ -1,0 +1,16 @@
+[package]
+name = "ori_passes"
+description = "Passes: each takes a graph and gives a new one"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+ori_graph = { path = "../ori_graph" }
+
+[dev-dependencies]
+ori_eval = { path = "../ori_eval" }
+ori_samples = { path = "../ori_samples" }

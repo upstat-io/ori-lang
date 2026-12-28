@@ -1,0 +1,15 @@
+[package]
+name = "ori_link"
+description = "From the machine code of a crate to object files and programs"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+blake3 = "1.8.2"
+hashbrown = { version = "0.17.0", default-features = false }
+object = { version = "0.39", default-features = false, features = ["std", "elf", "read_core", "write_core"] }
+rustc-hash = "2.0.0"

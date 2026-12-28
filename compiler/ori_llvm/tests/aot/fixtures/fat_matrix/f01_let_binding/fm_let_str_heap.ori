@@ -1,4 +1,0 @@
-@main () -> int = {
-    let s = "abcdefghijklmnopqrstuvwxyz1234";
-    if s.length() == 30 then 0 else 1
-}

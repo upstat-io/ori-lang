@@ -1,5 +1,0 @@
-@main () -> int = {
-    let x = 0;
-    let y = -x;
-    if y == 0 then 0 else 1
-}

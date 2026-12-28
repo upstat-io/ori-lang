@@ -1,5 +1,0 @@
-@main () -> int = {
-    let eq = 42 == 42;
-    let neq = 42 != 43;
-    if eq && neq then 0 else 1
-}

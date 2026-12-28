@@ -1,0 +1,136 @@
+# The compilers, and the builds that are made with each of them. In what follows, {toolchain} is the folder of the pinned
+# Rust release, {toolchains} the one that this and all others lie in, {ori} the ori that is measured, {cache} a folder that is
+# empty before the first build, and {cores} the number of the machine's cores.
+
+[[compiler]]
+id = "rustc"
+program = "{toolchain}/bin/rustc"
+
+# Unless a run is given an ori, it builds the one of a commit by the command that the commit has for the ori that people
+# run: `cargo run -p ori_dist` in `compiler/`. That is with link-time optimization, one unit of code per crate, jemalloc and
+# a profile of real runs, as the official rustc is built. That one is also laid out anew by BOLT, which ori is not.
+[[compiler]]
+id = "ori"
+program = "{ori}"
+arguments = ["--sysroot", "{toolchain}", "-Z", "unstable-options"]
+
+# Flags are those that Cargo gives for its profiles. Where a compiler keeps a cache, `cache` is added for every build but a
+# clean one. ori keeps none yet.
+#
+# `against` names the build of rustc that a build of ori is compared with, in what its programs do and in every figure. It
+# comes before, has the same profile, and does the same work. What one of the two leaves out all the same stands in `note`,
+# which is shown beside the figures and has to change with the compiler.
+#
+# The builds of rustc without `against` show how every program has to behave. A rustc that is called in another way than most
+# people call it cannot do that. So it has an `against` as well, and where its program does something else than that one's, it
+# only goes without figures. `program` calls another release of the compiler. With `alone`, only what stands for itself is
+# built, which is the large program.
+
+[[build]]
+id = "rustc-debug"
+compiler = "rustc"
+profile = "debug"
+flags = ["-C", "panic=abort", "-C", "embed-bitcode=no", "-C", "debuginfo=2"]
+cache = ["-C", "incremental={cache}"]
+note = "What `cargo build` runs, but with `panic = \"abort\"`. It also writes debug information, which Ori cannot do yet, so the figures for building and for sizes flatter Ori."
+
+# What Cargo gives for a profile with `debug = 0`.
+[[build]]
+id = "rustc-debug-plain"
+compiler = "rustc"
+profile = "debug"
+flags = ["-C", "panic=abort", "-C", "embed-bitcode=no", "-C", "strip=debuginfo"]
+cache = ["-C", "incremental={cache}"]
+note = "What `cargo build` runs, but with `panic = \"abort\"` and without debug information."
+
+# rustc has a second code generator that does without LLVM and was made for quick debug builds. It only comes with nightly
+# releases. This one is from the last days before 1.99 went its own way, and is installed with
+# `rustup toolchain install nightly-2026-08-13 --profile minimal --component rustc-codegen-cranelift-preview`.
+[[build]]
+id = "rustc-debug-cranelift"
+compiler = "rustc"
+program = "{toolchains}/nightly-2026-08-13-x86_64-unknown-linux-gnu/bin/rustc"
+profile = "debug"
+flags = ["-Z", "codegen-backend=cranelift", "-C", "panic=abort", "-C", "embed-bitcode=no", "-C", "strip=debuginfo"]
+cache = ["-C", "incremental={cache}"]
+against = "rustc-debug-plain"
+note = "The Rust nightly of 13 August 2026 with Cranelift 0.134.0 in place of LLVM, with `panic = \"abort\"` and without debug information."
+
+# The same release with LLVM tells what comes from the code generator and what from the release.
+[[build]]
+id = "rustc-debug-nightly"
+compiler = "rustc"
+program = "{toolchains}/nightly-2026-08-13-x86_64-unknown-linux-gnu/bin/rustc"
+profile = "debug"
+flags = ["-C", "panic=abort", "-C", "embed-bitcode=no", "-C", "strip=debuginfo"]
+cache = ["-C", "incremental={cache}"]
+alone = true
+against = "rustc-debug-plain"
+note = "The Rust nightly of 13 August 2026 with LLVM, with `panic = \"abort\"` and without debug information. It shows how much of the difference with Cranelift comes from the release."
+
+# As it comes, rustc uses several cores for LLVM only. Its front end can do so as well, which is not stable yet.
+[[build]]
+id = "rustc-debug-parallel"
+compiler = "rustc"
+profile = "debug"
+flags = ["-Z", "unstable-options", "--jobs-frontend", "{cores}", "-C", "panic=abort", "-C", "embed-bitcode=no", "-C", "strip=debuginfo"]
+cache = ["-C", "incremental={cache}"]
+alone = true
+against = "rustc-debug-plain"
+note = "rustc whose front end also works on every core, which is unstable, with `panic = \"abort\"` and without debug information."
+
+[[build]]
+id = "rustc-release"
+compiler = "rustc"
+profile = "release"
+flags = ["-C", "opt-level=3", "-C", "panic=abort", "-C", "embed-bitcode=no", "-C", "strip=debuginfo"]
+cache = ["-C", "incremental={cache}"]
+note = "What `cargo build --release` runs, but with `panic = \"abort\"`."
+
+# The flags ask for debug information, so that it shows in the program as soon as ori writes any.
+[[build]]
+id = "ori-debug"
+compiler = "ori"
+profile = "debug"
+flags = ["-C", "panic=immediate-abort", "-C", "embed-bitcode=no", "-C", "debuginfo=2"]
+against = "rustc-debug-plain"
+note = "Compared with rustc without debug information, which Ori cannot write yet. Ori also skips borrow checking, unwinding tables, panic messages and some lints, so its build times look better than they should."
+
+[[build]]
+id = "ori-release"
+compiler = "ori"
+profile = "release"
+flags = ["-C", "opt-level=3", "-C", "panic=immediate-abort", "-C", "embed-bitcode=no", "-C", "strip=debuginfo"]
+against = "rustc-release"
+note = "Ori skips borrow checking, unwinding tables, panic messages and some lints, so its build times look better than they should."
+
+# This one tells what of the time that Ori saves comes from the threads that its front end works with on the large program.
+# The released rustc has one.
+[[build]]
+id = "ori-debug-one-thread"
+compiler = "ori"
+profile = "debug"
+flags = ["-Z", "threads=1", "-C", "panic=immediate-abort", "-C", "embed-bitcode=no", "-C", "debuginfo=2"]
+alone = true
+against = "rustc-debug-plain"
+note = "Compared with rustc without debug information, which Ori cannot write yet. This Ori reads and checks the program with one thread, as rustc does. Ori also skips borrow checking, unwinding tables, panic messages and some lints, so its build times look better than they should."
+
+# With `stay`, a compiler stays after its first build and is asked for each of the next ones. Only these are measured, and
+# the program that comes out of the first one. Everything else about such a build is as in the one without.
+[[build]]
+id = "ori-debug-stays"
+compiler = "ori"
+profile = "debug"
+flags = ["-C", "panic=immediate-abort", "-C", "embed-bitcode=no", "-C", "debuginfo=2"]
+stay = ["--stay"]
+against = "rustc-debug-plain"
+note = "Compared with rustc without debug information, which Ori cannot write yet. This Ori has stayed in memory since its first build, while rustc starts anew and reads its cache. It leaves room in its programs for later changes. Ori also skips borrow checking, unwinding tables, panic messages and some lints, so its build times look better than they should."
+
+[[build]]
+id = "ori-release-stays"
+compiler = "ori"
+profile = "release"
+flags = ["-C", "opt-level=3", "-C", "panic=immediate-abort", "-C", "embed-bitcode=no", "-C", "strip=debuginfo"]
+stay = ["--stay"]
+against = "rustc-release"
+note = "This Ori has stayed in memory since its first build, while rustc starts anew and reads its cache. It leaves room in its programs for later changes. Ori also skips borrow checking, unwinding tables, panic messages and some lints, so its build times look better than they should."
